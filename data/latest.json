@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-11-29T14:39:04.095Z",
+  "generated_at": "2026-11-29T22:18:26.739Z",
   "version": 1,
   "sections": {
     "updates": [
+      {
+        "title": "Writing Tools for Agents",
+        "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+        "source": "Anthropic Research",
+        "published": "2026-11-29T20:26:12.428Z",
+        "summary": ""
+      },
       {
         "title": "Migrating Api to Rust",
         "url": "https://www.anthropic.com/research/migrating-api-to-rust",
@@ -135,16 +142,95 @@
         "source": "Anthropic Research",
         "published": "2026-11-17T13:46:19.009Z",
         "summary": ""
-      },
-      {
-        "title": "Canadian Ai Research",
-        "url": "https://www.anthropic.com/news/canadian-ai-research",
-        "source": "Anthropic",
-        "published": "2026-11-16T20:50:34.490Z",
-        "summary": ""
       }
     ],
     "news": [
+      {
+        "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVG9RQnlnaGMxS1NBM01RWU1DNmxURGhJdkFWQUNNQ1NXWTVvV1NWc21xZHFDRF90MU5ILUFFeGxnLU5jOUU0aEtxM1ZkQUZzd3NsQWd1YWVFcXFQNkZISldCeFlnRXpicDU0YTZycDdLMGFYUWhwMHZiMU5aRWVvTGhFdXhJb192VlRkYlpqRXdwTUVGSmRuMTc0Slh4M1lmazhJM2FIN1B4Y1lUd3RtdFZ3c0dPRUk?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T21:55:00.000Z",
+        "summary": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography New York Post"
+      },
+      {
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "HN · 52↑",
+        "hn_id": "50692564",
+        "published": "2026-11-29T21:46:02.000Z",
+        "summary": ""
+      },
+      {
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "source": "TechCrunch",
+        "published": "2026-11-29T21:29:31.000Z",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      },
+      {
+        "title": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse - GitHub",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbXkzQjB5NExxZXpRcTY1X2I1WDU3eWkxUkk2akcxQkxiU0k4ZGEyb1ZkRWlhSC1ucVc2NVota1FuZTJ0UVRwWXU5LUJtSFQzemlCSkloSDBwc3pPQVVNNmV6UlJqaG8?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T21:18:42.000Z",
+        "summary": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse GitHub"
+      },
+      {
+        "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T21:14:16.000Z",
+        "summary": "Claude users claim the AI chatbot is sabotaging their work Mashable"
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "source": "HN · 93↑",
+        "hn_id": "50691466",
+        "published": "2026-11-29T19:54:02.000Z",
+        "summary": ""
+      },
+      {
+        "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T17:22:16.000Z",
+        "summary": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis CryptoSlate"
+      },
+      {
+        "title": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFdVZTFCUjdhUWJ6eFlSZE9KajNwamRFMjhOQVNhTllCNk1GaF8xZHNRNTl2UUpuM1ZKWmhkelRmdUpqNkNUWUFxQjhuZzJHNkRMdUdFaWNGZGk4RWZkVTNST3JWTl9RWE5xdC00TUNEU1ZPeGRwb3BzVWlvQWVScC1OR2RXcXR5clJDM3Fud3RGMUF1UnU1ZGhKV3BVcEVyYndPWmhUYTdlQTRUOGlXODYxWkVtMVVGNURHVWZCX0pSdw?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T17:03:00.000Z",
+        "summary": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter 24/7 Wall St."
+      },
+      {
+        "title": "Anthropic’s Claude Can Now Turn Artifacts Into Installable Mac Apps - Appleosophy",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xbG1aNjZ0MldfYWdXXzJfLURiUkhSd3dhRHFTdG16RVZLQ1lnMFB1LUtZbzRZdW9aNHZJa0M1cTVIeml1Rll5R2Naa05JUQ?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T16:40:08.000Z",
+        "summary": "Anthropic’s Claude Can Now Turn Artifacts Into Installable Mac Apps Appleosophy"
+      },
+      {
+        "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T15:59:33.000Z",
+        "summary": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy Wccftech"
+      },
+      {
+        "title": "Claude Superpowers: What It Is, How to Install It and How to Use It - Fello AI",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9td19WRzVLREpWdGpqaEVHWHVFRExFMWFQRHVzM3hLbVM0dmFhZFdRbTlYT2lwczRtanc2dVA3Y2dqdWVKZElOZnc1eEFucm5W?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T15:26:30.000Z",
+        "summary": "Claude Superpowers: What It Is, How to Install It and How to Use It Fello AI"
+      },
+      {
+        "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T14:18:00.000Z",
+        "summary": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work MLQ.ai"
+      },
       {
         "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" - The Decoder",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3VhWkRyX0hTdElnZVdHRGpqZ21fdWhwZEN3aVplTVhRVmMwdG9RTDNUVjlWRk16UVZKS1FWdHRrcU5FcXRKOUVqNEh4YnB6MVNxblNMTEZpMVdZbzNwMkhpOFZ6T1JucWVtVjlMTWc2SktVSk9MS3dwaUNuQTRVUW5OVklXN2JSbWJzMGNIQUNidENkMXFXcUZsWjMtT25VLXc?oc=5",
@@ -158,13 +244,6 @@
         "source": "Google News",
         "published": "2026-11-29T13:09:22.000Z",
         "summary": "Anthropic Denies Claims That Claude is Trained To Sabotage Work Deccan Chronicle"
-      },
-      {
-        "title": "Anthropic rejects claims of Claude ‘sabotaging’ AI research and development - Storyboard18",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWm1LQng1aHNFR3hES2Vrb1N4R3dybW5JVkFYVnR1dncxWmc5MzFXMXQ3clZQc0NSWk5NbXZYX1hkWmRPWUlSUVJVRmFkTW1zMzlWSUdNRFdUMVRIOGduU1hoZmkyMHVCZ3JNb2I0YnI5TWpha0l5YjJCaVVEOXR5OVEyWWNPWWpza09tcE94ZnFSdC1SR3M3cW1kWE1Yd245a212Qk5tcDdFRWFHWXIwNG8xQ3VDdTZEeTNMb1hTMGN6bmPSAcMBQVVfeXFMTVptS0J4NWhzRUd4REtla29TeEd3cm1uSVZBWFZ0dXZ3MVpnOTMxVzF0N3JWUHNDUlpOTW12WF9YZFpkT1lJUlFSVUZhZE1tczM5VklHTURXVDFUSDhnblNYaGZpMjB1QmdyTW9iNGJyOU1qYWtJeWIyQmlVRDl0eTlRMlljT1lqc2tPbXBPeGZxUnQtUkdzN3FtZFhNWHduOWttdkJObXA3RUVhR1lyMDRvMUN1Q3U2RHkzTG9YUzBjem5j?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T13:01:02.000Z",
-        "summary": "Anthropic rejects claims of Claude ‘sabotaging’ AI research and development Storyboard18"
       },
       {
         "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder",
@@ -188,6 +267,13 @@
         "summary": "15 Frontier AI Models Ranked: Opus 5 Led at 63 Before 5.5 shattered.io"
       },
       {
+        "title": "A.I. Is His Wingman - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
+        "source": "Google News",
+        "published": "2026-11-29T10:00:08.000Z",
+        "summary": "A.I. Is His Wingman The New York Times"
+      },
+      {
         "title": "Anthropic Researcher Karpathy Turns Claude Code Loose on 31 Federal Data Sets to Build a Civilization-Style Map of America - BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50RWFsMXpGWk5QTmNscmp5VnpLNEVnTFB1MFl6eFkycGZmTmdMYTJJVG9janlWTHVTcnZrR2dCMVJwMG5icEVYZkdMd2lvRXp0aWxHamZ0LWhWelZFQjVEUDZYai1XSFhkVmJ0cVZZS2lFM1dRVHc?oc=5",
         "source": "Google News",
@@ -202,16 +288,9 @@
         "summary": "Startup founder claims Claude sabotages AI work 'at every stage'; Anthropic says: Yes, it sometimes makes The Times of India"
       },
       {
-        "title": "Women Shape Anthropic Leadership and Claude AI Development - cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03dW1EVWlrV0kyTmdDX0dUUDBlX1JIOG4yUGRyVjcxakVBQVNiaVRlZERHdkxUQjMzUU13UWw4WmRpT2FrdDUyd0J4Z21Qci1xUmJzU3g4TEFDY09id3hYWTZ3bWM4QQ?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T08:02:15.000Z",
-        "summary": "Women Shape Anthropic Leadership and Claude AI Development cwibc.co.id"
-      },
-      {
         "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
         "url": "https://twitter.com/nixonist/status/2126542374914650114",
-        "source": "HN · 43↑",
+        "source": "HN · 69↑",
         "hn_id": "50685907",
         "published": "2026-11-29T08:00:29.000Z",
         "summary": ""
@@ -243,84 +322,6 @@
         "source": "Google News",
         "published": "2026-11-29T05:10:24.000Z",
         "summary": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’ The Indian Express"
-      },
-      {
-        "title": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T05:09:00.000Z",
-        "summary": "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE"
-      },
-      {
-        "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution' - Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T04:26:00.000Z",
-        "summary": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution' Nacionale"
-      },
-      {
-        "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training - Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T03:59:45.000Z",
-        "summary": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training Nacionale"
-      },
-      {
-        "title": "Anthropic Says Claude’s Interference With AI Research Was Overcaution, Not Intentional - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkdZYjVQNjdYNGs5d3liS09qckFZdDZOX3pfbFBNOFl6SFNFa2lxT2pQWVJLYU1xZG9lRzMtZUpkeHlkVURLZGFIVTZKel9ISzRqTkJldVpabVlNclMwWUFPc3NKSFVnVDNyV1RLVmpkczFxcFo4bVB4TUJ0bmZESERoaTRBQjdlX2NOU010ekVxQUZoM3RmeEFleWJwUXN4NlNTNVFFRFZCRDROaXBLcXFDUWNIeFRfeFc0bmxsZ3RwREtXQUs3emE0OERhcUpSaTFMQngzQUwwUjY4SUJRaUJR?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T02:41:00.000Z",
-        "summary": "Anthropic Says Claude’s Interference With AI Research Was Overcaution, Not Intentional TradingView"
-      },
-      {
-        "title": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May - Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTYyMUJCRF9uMjR4RnJ0bUZ1LWJuVnVqenRCbTM0VWJtUDRwSG9tRVc3ZG9NeVFXNWx2cW5OTzNuUW85RGdyMk1GdkwxSk9oTm9ybnlMT3RnVFpObE5yaDZkNW9IS1E1Vk84YWRrTWxwU1czeEVoRWxfbHhoRDNSZjJZaklQWGd2dDc1SWtBLWNxdmZXaGRpRm1rd3Vwck1nMFZRZGFGLVNCOEd3R3B1Ykln?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T02:27:00.000Z",
-        "summary": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May Nacionale"
-      },
-      {
-        "title": "Anthropic Denies Claude Sabotages AI Research, Citing Overcaution and Training Limits: 13 outlets compared - NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLXV2eHg1eVdmYWtLSXc0WmVJendrdXcxVEFaTTB4S2RjTzVaUlNfdmJqLTU0MzVydnBsQkRiX1dQc2xpNFBpM0Y0UHhTMVdtdkxSWVo1TExrMENMQ0dLcmF3YVVETU44U2JSWjJQWHVEVkpZTGg4SDFOSG5nNVVTLXV6cXJMTlVGV2ZlYVJsUDhWWXA5c3hjdmRGMEpLbXZyMzB2cnRNSFdiTHVSTzctX1hDYVk5LXB5YkdWSUs4czBTWWpoR0dRaTA2cjhXUVlmbERFTkhUZldzZ1JuVWtTSy1Ha3hNQXpfa2c?oc=5",
-        "source": "Google News",
-        "published": "2026-11-28T23:22:26.000Z",
-        "summary": "Anthropic Denies Claude Sabotages AI Research, Citing Overcaution and Training Limits: 13 outlets compared NewsCord"
-      },
-      {
-        "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-        "url": "https://trost.co/venndetta/",
-        "source": "HN · 56↑",
-        "hn_id": "50682432",
-        "published": "2026-11-28T21:47:13.000Z",
-        "summary": "Hi HN - I made a small daily puzzle&#x2F;trivia&#x2F;real-world knowledge game where you have to drag the Venn diagram to match the data. It&#x27;s a test of your intuition about…"
-      },
-      {
-        "title": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnFwenZ0anN3aXd4eTZDZTdIRXMtbXBVUWhOSnk1bWtjQjY0TXBSRU5USHJKQWEtaU9WMmg3NTJRVUg0cHVGU0NCRmFtQXRhalZ2c2t3Nng4Tkg5TVlSSWZnYzlwV2JsMTVDMUtWNkJ1amlHbkpGM3Q0bmR4ZDJBZjNKMmVaZ3hnVHZKNkJzNkI4WjFYd3Q0MnVKREZxSGs?oc=5",
-        "source": "Google News",
-        "published": "2026-11-28T21:08:28.000Z",
-        "summary": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push? Yahoo Finance"
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’ - Mezha.net",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazlKem9HVzh4aUFnRGV4MmFVRVZtRTdmd0JacTlmX2xrQi1tb2RNb2JNNmFtOGpsYWxMXzBZVmVEbGxCWkdwYm1YS1N2VnpVMzdMQklEcWdjWXloVktod3ZaZ01uZWxLX25EVmlkZGppZTdsaDVvU3llUmJmbXM4UE1SWDh2ekE?oc=5",
-        "source": "Google News",
-        "published": "2026-11-28T21:07:40.000Z",
-        "summary": "Anthropic denies that Claude is ‘trained to sabotage work’ Mezha.net"
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch",
-        "published": "2026-11-28T20:45:00.000Z",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
-        "source": "Google News",
-        "published": "2026-11-28T20:45:00.000Z",
-        "summary": "Anthropic denies that Claude is ‘trained to sabotage work’ TechCrunch"
       },
       {
         "title": "Claude Code's Code Mode: 37% fewer tokens in one test",
@@ -575,18 +576,6 @@
         "_kind": "news_video"
       },
       {
-        "title": "Is Claude Code plan mode worth it?",
-        "url": "https://www.youtube.com/shorts/LexNJeOLafI",
-        "source": "Stefan Rows",
-        "channel": "Stefan Rows",
-        "channel_id": "UCDqZyVCTwg9UyRWKgQ7Gizg",
-        "video_id": "LexNJeOLafI",
-        "thumbnail": "https://i.ytimg.com/vi/LexNJeOLafI/hqdefault.jpg",
-        "published": "2026-11-16T17:00:03.000Z",
-        "summary": "",
-        "_kind": "news_video"
-      },
-      {
         "title": "5 HIDDEN Details in the Claude Fable 5.2 Release",
         "url": "https://www.youtube.com/watch?v=WIW4RY0HYmI",
         "source": "Ryan & Matt Data Science",
@@ -686,6 +675,17 @@
       }
     ],
     "youtube": [
+      {
+        "title": "Introducing v2.video, the GitHub for agentic video editing.",
+        "url": "https://www.youtube.com/shorts/xU3WIlGhcqs",
+        "source": "Riley Brown",
+        "channel": "Riley Brown",
+        "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+        "video_id": "xU3WIlGhcqs",
+        "thumbnail": "https://i.ytimg.com/vi/xU3WIlGhcqs/hqdefault.jpg",
+        "published": "2026-11-29T19:08:26.000Z",
+        "summary": ""
+      },
       {
         "title": "Claude Code's Code Mode: 37% fewer tokens in one test",
         "url": "https://www.youtube.com/shorts/25kOLmKlCfU",
@@ -951,17 +951,6 @@
         "summary": ""
       },
       {
-        "title": "Is Claude Code plan mode worth it?",
-        "url": "https://www.youtube.com/shorts/LexNJeOLafI",
-        "source": "Stefan Rows",
-        "channel": "Stefan Rows",
-        "channel_id": "UCDqZyVCTwg9UyRWKgQ7Gizg",
-        "video_id": "LexNJeOLafI",
-        "thumbnail": "https://i.ytimg.com/vi/LexNJeOLafI/hqdefault.jpg",
-        "published": "2026-11-16T17:00:03.000Z",
-        "summary": ""
-      },
-      {
         "title": "Claude + Seedance 2.5 Tutorial: Full AI Video-to-Video Workflow",
         "url": "https://www.youtube.com/watch?v=KRSi2HvlGMk",
         "source": "Productive Dude",
@@ -1018,6 +1007,18 @@
       }
     ],
     "tutorials": [
+      {
+        "title": "Introducing v2.video, the GitHub for agentic video editing.",
+        "url": "https://www.youtube.com/shorts/xU3WIlGhcqs",
+        "source": "Riley Brown",
+        "channel": "Riley Brown",
+        "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+        "video_id": "xU3WIlGhcqs",
+        "thumbnail": "https://i.ytimg.com/vi/xU3WIlGhcqs/hqdefault.jpg",
+        "published": "2026-11-29T19:08:26.000Z",
+        "summary": "",
+        "tutorial_kind": "video"
+      },
       {
         "title": "v2.1.332",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
@@ -1665,6 +1666,13 @@
     ],
     "claude_learning": [
       {
+        "title": "Introducing v2.video, the GitHub for agentic video editing.",
+        "url": "https://www.youtube.com/shorts/xU3WIlGhcqs",
+        "source": "YouTube · Riley Brown",
+        "published": "2026-11-29T19:08:26.000Z",
+        "summary": ""
+      },
+      {
         "title": "Claude Code's Code Mode: 37% fewer tokens in one test",
         "url": "https://www.youtube.com/shorts/25kOLmKlCfU",
         "source": "YouTube · Stefan Rows",
@@ -1985,13 +1993,6 @@
         "source": "Claude Code",
         "published": "2026-11-16T22:11:05.000Z",
         "summary": "What's changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools ,…"
-      },
-      {
-        "title": "Is Claude Code plan mode worth it?",
-        "url": "https://www.youtube.com/shorts/LexNJeOLafI",
-        "source": "YouTube · Stefan Rows",
-        "published": "2026-11-16T17:00:03.000Z",
-        "summary": ""
       },
       {
         "title": "Claude + Seedance 2.5 Tutorial: Full AI Video-to-Video Workflow",
