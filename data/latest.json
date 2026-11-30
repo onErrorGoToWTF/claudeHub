@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-11-30T04:46:02.366Z",
+  "generated_at": "2026-11-30T17:34:23.057Z",
   "version": 1,
   "sections": {
     "updates": [
+      {
+        "title": "Server Firmware Vulnerability",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "source": "Anthropic Research",
+        "published": "2026-11-30T16:23:25.152Z",
+        "summary": ""
+      },
+      {
+        "title": "Working with Ai",
+        "url": "https://www.anthropic.com/research/working-with-ai",
+        "source": "Anthropic Research",
+        "published": "2026-11-30T10:08:01.993Z",
+        "summary": ""
+      },
       {
         "title": "Writing Tools for Agents",
         "url": "https://www.anthropic.com/research/writing-tools-for-agents",
@@ -29,13 +43,6 @@
         "url": "https://www.anthropic.com/research/team/interpretability",
         "source": "Anthropic Research",
         "published": "2026-11-24T06:56:52.923Z",
-        "summary": ""
-      },
-      {
-        "title": "Working with Ai",
-        "url": "https://www.anthropic.com/research/working-with-ai",
-        "source": "Anthropic Research",
-        "published": "2026-11-23T22:13:27.525Z",
         "summary": ""
       },
       {
@@ -135,193 +142,197 @@
         "source": "Anthropic",
         "published": "2026-11-17T17:10:23.887Z",
         "summary": ""
-      },
-      {
-        "title": "Building Strong Safety Evaluations",
-        "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-        "source": "Anthropic Research",
-        "published": "2026-11-17T13:46:19.009Z",
-        "summary": ""
       }
     ],
     "news": [
       {
-        "title": "Anthropic’s Claude Output Can Be Installed as Software - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUJxLW9ZUWtVc0pTOVo1N3NOOExIUU5SQXJmQ2tsMEJOek4zdmFjWHFLM25FWW1scWRSaThpYkFhSjBaYVRYUmFzWFUwcW8tck1hellEMDRvTGN4TFlLemFCZ1FLellGRDZhSlFHWU1zUXQtdmw5SWI5UmlEcTJRVUpISENrMHVZZExSalJSLVBMMTdONk9yeGtB?oc=5",
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "source": "Ars Technica",
+        "published": "2026-11-30T17:22:08.000Z",
+        "summary": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" concerns. In a follow-up…"
+      },
+      {
+        "title": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update - The National",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEVIOXlybjJMcEFhNEhHaXlFV2E1VnpBSFlqTWtfUTNqSExhSnJlWjJEeWVWNXUxTHAzMnRRRWUxWWNvX0ZNaTFxYWg5enZWQXNIMEZSQjJtQmt5U1hMZXBpS1g0LXdHa0JiYU82TmlNZ1FOSGdzNmRNbzVfNENMZXFoa1ZQZXpaYlVtb1Rmck9ob24xWmdreTE0bHRYX0hJMTI0YkhJc3JMUQ?oc=5",
         "source": "Google News",
-        "published": "2026-11-30T03:58:04.000Z",
-        "summary": "Anthropic’s Claude Output Can Be Installed as Software WSJ"
+        "published": "2026-11-30T17:03:45.000Z",
+        "summary": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update The National"
       },
       {
-        "title": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse - GitHub",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbXkzQjB5NExxZXpRcTY1X2I1WDU3eWkxUkk2akcxQkxiU0k4ZGEyb1ZkRWlhSC1ucVc2NVota1FuZTJ0UVRwWXU5LUJtSFQzemlCSkloSDBwc3pPQVVNNmV6UlJqaG8?oc=5",
+        "title": "Anthropic says an unreleased Claude model found the 18-year-old EDK II boot flaw - MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjJEelpXSER4a2hueFFVcXl3MWF4R3RrUU96N1JKa3hSU1V5ZG5uWk1OZXllWlBmWktUSW9MbjZsTUMzVlZlaW1SWnlMemx1T1V0aXhWTllRcWFfampRRncwNk5QZEhrOTFGbFdrMWluV3dRWGxoVlZZR0dUWmZGMFJoNG9RTDIycm41TU9UaGJBbklwM0hrTGJSdnpxWmxDc3M4?oc=5",
         "source": "Google News",
-        "published": "2026-11-30T03:15:58.000Z",
-        "summary": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse GitHub"
+        "published": "2026-11-30T17:03:45.000Z",
+        "summary": "Anthropic says an unreleased Claude model found the 18-year-old EDK II boot flaw MLQ.ai"
       },
       {
-        "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+        "title": "Fable 5.2 costs 2x per token. Anthropic says half per task",
+        "url": "https://www.youtube.com/shorts/FHskZ3f_0Mg",
+        "source": "Stefan Rows",
+        "channel": "Stefan Rows",
+        "channel_id": "UCDqZyVCTwg9UyRWKgQ7Gizg",
+        "video_id": "FHskZ3f_0Mg",
+        "thumbnail": "https://i.ytimg.com/vi/FHskZ3f_0Mg/hqdefault.jpg",
+        "published": "2026-11-30T17:00:23.000Z",
+        "summary": "",
+        "_kind": "news_video"
+      },
+      {
+        "title": "Musk's RSA-2048 Crack Chatter Was Off Target: Anthropic Paper Points to Lattice Math, Not Web Encryption - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yMFBUNjEwdEN5RU4xamFrVFlnREFYTDZ1MG9Ld3RjSDJYYTd4RjVGdkNpYnhDRXd1SnhvMV9GS3M2Z1RLSXRRMVh1bVFaQVhvZVlSVEdleVU4RGhxaDFsLXozOEtmU1FoSFBlNWs2dlI3ZHM4U0E?oc=5",
         "source": "Google News",
-        "published": "2026-11-30T03:11:09.000Z",
-        "summary": "Claude users claim the AI chatbot is sabotaging their work Mashable"
+        "published": "2026-11-30T16:55:00.000Z",
+        "summary": "Musk's RSA-2048 Crack Chatter Was Off Target: Anthropic Paper Points to Lattice Math, Not Web Encryption BigGo Finance"
       },
       {
-        "title": "A.I. Is His Wingman - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObF9tRFlzckZldXB1b2diSXRhNzZxbWVneW02NUZBZVpBTDcxU01rVjdTemJrcnU4NkdTR05fMXduYlYtbEpRZFBaUEsyQmU1NEJKT080dU91UzZIUmlxQTJHT19JdGFrTmhseC1qYVBwcVdpS3UyOTBFV0RJRXNyYw?oc=5",
+        "title": "Anthropic Expands Government Access to Claude Mythos After Helping Find 129,000 Security Flaws - TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkxIVU9ESXZpbzQxc2cxZFNlZS1zT3dybEtjb3Z0SGg1djB2TGlram5MbWNBOVZVaFl0UzNUSmtqMW5oMXpDWG9ZeFZFNTBXVkphcTY0M29QVTJ6Q3dfQWlnYmU1V3RWQ3FldVFmOHhGM2lGSG90aDBDN09KZmlpLVdJT2tYSkY0LUk1TmNUNl9jMXBhNEpJSm45MkJQOTNjVFYxSGxPUlF6aFFfXzZVaVFBdmplRUVrRk92RDFOeDE?oc=5",
         "source": "Google News",
-        "published": "2026-11-30T02:41:43.000Z",
-        "summary": "A.I. Is His Wingman The New York Times"
+        "published": "2026-11-30T16:37:27.000Z",
+        "summary": "Anthropic Expands Government Access to Claude Mythos After Helping Find 129,000 Security Flaws TipRanks"
       },
       {
-        "title": "Anthropic Shredded Millions of Physical Books to Train AI: Can Machines Truly Generate Original Human Knowledge? - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjemY2WmhmcXd3Y2pnSXk5OGxzVk5mbE5KaEJoVEpQdlZVNWl6Tkt1bVd3VWx1MGlzMFdVYXVuR3oyd0pMeWkyVGg5MkxBRldnVXRn?oc=5",
+        "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise - Wccftech",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeFpURDk0OEtXbGNfdlVQUjlodUdmdnI1VmdsLWt1akp5dTBubnhKQ0RPUmY3bW1PUlFBUFVPYXVXc1JQS0p2MVkwUEc5djZOSEY0WmltcTU0T3pId25kQi1ZS3BSNXN5aDBUU0NYd0V4RUdoWkVvUFpPajNMY0g1czFDUEhVa1FHVDdPd2E1SFRCUjRSZXVmMmtwSEJ5cmlXZGZUdlZtRVh2aldQZm1oWGpoMDhQVHpNYnpUMGE5QmdyMy1jUW55ZnctQWFObGhRdGQwSEtQaG5iUzDSAeABQVVfeXFMUHdrR1RtdmsyUzJQMWdhNGszZUtwV2FoeFJtU3lmMkdvVVI2TUhDT2xkczk3bGhBVl85RklmNTBCd2t2WEk5bF9UOElybG5aZjN5NVZ1ZGJxZ2NSMFV5R3FYYXhSSkd1cE1SSUlOZHZGNVRfVEtiNWI1S25DVGJyWEd6X1AwLVFEcWV4WERubngxNV84UUpZc0xxWnNpLVBUTEpFRk53NkF4MjZvS1JHdHdvRjJpT3pVckwtVXR6dy1lcHl6b0tseHJmYzhVbFdMMEVSUUR1SEtnVTYxT0VhTFM?oc=5",
         "source": "Google News",
-        "published": "2026-11-30T01:22:04.000Z",
-        "summary": "Anthropic Shredded Millions of Physical Books to Train AI: Can Machines Truly Generate Original Human Knowledge? 36Kr"
+        "published": "2026-11-30T16:32:59.000Z",
+        "summary": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise Wccftech"
       },
       {
-        "title": "Claude Finds Dwarf Planet Candidate in Rubin Data (590 km) - explainx.ai",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjBwTTRxX2ZDdGRjdldsSnZ6ODV3WGtlTUdMc0xoekNQTlc3VnAtME9aZGdOejBIc3I1QnpVSzFieFlJRDJSN3gxMTRvWG52cWFMeWtzSkpNX1lyRUFrWTZBNnhtcDVQT0pFSDduSUpSMzZ6UGgwNnJlTE5SWTBBT05ydlJTNGtCdGRiOTZnUlpOcHI2NU95VDR5aXIyWkZRUUVSQnNERk96ekN2WEVYbQ?oc=5",
+        "title": "Bitcoin, Ether, RSA Not Broken by Looming Anthropic Result, Cryptographer Says - unchainedcrypto.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTRyX0ZIQmhXTUZzZ0pRX1BMa0t1S0pJTXVkazNmTWVOVTJBQmRfVmJjeU9PdXRoRzM3UWxWM2twTkFVbTZzMVZLanBUaHdMQ2FtRnRJSTRIODlYUWc1MVJDOGlNV21fY1JZYjZhTmVrUjBzZzRKUEE5ZnZqMzBfb0J0UExubXhxNUxETnJHWWI0OVZ1UTlTZFdRVzRsSDR3QzhVZTVGcw?oc=5",
         "source": "Google News",
-        "published": "2026-11-30T00:00:00.000Z",
-        "summary": "Claude Finds Dwarf Planet Candidate in Rubin Data (590 km) explainx.ai"
+        "published": "2026-11-30T16:16:00.000Z",
+        "summary": "Bitcoin, Ether, RSA Not Broken by Looming Anthropic Result, Cryptographer Says unchainedcrypto.com"
       },
       {
-        "title": "Claude and I found a dwarf planet candidate",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "source": "HN · 226↑",
-        "hn_id": "50693649",
-        "published": "2026-11-29T23:39:37.000Z",
-        "summary": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome..."
-      },
-      {
-        "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZVSHJ3eHB1Rjg0NUpqT2dHSGp5ck03TUM0a2ZIVzRoci1XSzZhWDhGdDlMSlI4M2xidWFoTUhLdmhmUmlGRVZZNTFmRE9jVHJkQ1ZCZVRadmUxTVI3UmRkemlMTXVPVVFuTmd6RTBRYXpYa04wZFhENm93Y0dyOTNvcjd3c3hEcUduUnFfSVlmUmNEUGpKN1ctb1VFTnplN1RLTk4tdHFrRjBBZGZlYUp4Zw?oc=5",
+        "title": "Anthropic Delays Next AI Model to January Amid Safety Push - The Tech Buzz",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUG96SWhsRFI3UU9PaTJNQXU4NFZKWFZmclBqOHpSdGJ6ZDhUOXJBcHc4NE1rbW5MNDlLWlBrSjFocE9GMnZMQ2dxX3dxNUc0OUJScFFuNVZja2xKbWdhd0RUckFoOUxkcGlfZk16QXN2UkN4TkNySERxazFLSTJyVUgzMjdHakJ1TFBVM1NTbE0wN21BQUE?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T21:55:00.000Z",
-        "summary": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography New York Post"
+        "published": "2026-11-30T16:03:44.000Z",
+        "summary": "Anthropic Delays Next AI Model to January Amid Safety Push The Tech Buzz"
       },
       {
-        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-        "source": "HN · 286↑",
-        "hn_id": "50692564",
-        "published": "2026-11-29T21:46:02.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
         "source": "TechCrunch",
-        "published": "2026-11-29T21:29:31.000Z",
-        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+        "published": "2026-11-30T15:59:45.000Z",
+        "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
       },
       {
-        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "source": "HN · 322↑",
-        "hn_id": "50691466",
-        "published": "2026-11-29T19:54:02.000Z",
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier - TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR3cW5xa0xDT1ExZnFFMWNDNGlrQ2hQUThKazhTV1JsSl9jYTJsMEJrQ0JFSUhxcXUxZW5Ndl9xQzdLNU5Yam1SVnc5Q0Q4SlZzMXVSaVViVnVMZEk1czVnNDhyd2dQVHBOYTlaWS1fV3M0bGRXV0Zvay04TG1fdzg4Rm5tZVJrSVQtb0N1YkI4TUd2QXZZSXNXU2IzNE9kVVc2VGNkOEgxRVFlMjB5UHdzOGxUdw?oc=5",
+        "source": "Google News",
+        "published": "2026-11-30T15:59:45.000Z",
+        "summary": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier TechCrunch"
+      },
+      {
+        "title": "Anthropic Confirms Limited Mythos 5.2 Access in AWS GovCloud - The Defiant",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNXzRKT0pFX3lpcEdJNGVRcHN2blB1LUhXbWY2cDdvSjdVX2tnZWcwaTByaXJZRkZHeC15aDFVRFBFQzBCZ2d1RVlRYWxIaVk2Vl92b2hnS3lud2Vac2VuZ2xtN1FQUVZsNTh0SmowQ3JHV0xhX1Fic2JmZUFiLW8xZFVybVpWeXF5QnZxXzlmVHNDa0ZGV2FKSWJ3?oc=5",
+        "source": "Google News",
+        "published": "2026-11-30T15:53:50.000Z",
+        "summary": "Anthropic Confirms Limited Mythos 5.2 Access in AWS GovCloud The Defiant"
+      },
+      {
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "source": "HN · 30↑",
+        "hn_id": "50701430",
+        "published": "2026-11-30T15:52:05.000Z",
         "summary": ""
       },
       {
-        "title": "Top cryptographers prepare for AI advances as rumors of encryption breakthroughs spread - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUG1FTVZzVnkwWHFfU2ZwR0hSbUNNV3RkalRaaGdtVzU4SmdGVU45U2VpQk51QlFZaHpuTFlIT0ZJNFpXN1hDMlRLNkNpclhTU0RUWE5YVnV5cVNTMWVydlo4NUtXSW1ob180aVBlRnkzV2xNbDJmLTFodFdRZDJKSTdBS0lrMm5mTC03U1kyc2dTRnhOcXZxaTFfVXNabk5PUDZGUFdsbEdiMmc4SGhmUXQyZU1sZ0FSbVpDdHF4enpnOUQ3WGo3Zg?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T18:30:18.000Z",
-        "summary": "Top cryptographers prepare for AI advances as rumors of encryption breakthroughs spread CoinDesk"
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "source": "HN · 65↑",
+        "hn_id": "50701252",
+        "published": "2026-11-30T15:41:36.000Z",
+        "summary": ""
       },
       {
-        "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5",
+        "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T17:22:16.000Z",
-        "summary": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis CryptoSlate"
+        "published": "2026-11-30T15:32:21.000Z",
+        "summary": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post CNBC"
       },
       {
-        "title": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFdVZTFCUjdhUWJ6eFlSZE9KajNwamRFMjhOQVNhTllCNk1GaF8xZHNRNTl2UUpuM1ZKWmhkelRmdUpqNkNUWUFxQjhuZzJHNkRMdUdFaWNGZGk4RWZkVTNST3JWTl9RWE5xdC00TUNEU1ZPeGRwb3BzVWlvQWVScC1OR2RXcXR5clJDM3Fud3RGMUF1UnU1ZGhKV3BVcEVyYndPWmhUYTdlQTRUOGlXODYxWkVtMVVGNURHVWZCX0pSdw?oc=5",
+        "title": "Anthropic's Revenue Is Growing 1,206%. Here's the Stock Price That Justifies It. - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZGphODZfRktRVl9pNURhSVFCbnBLU25idWZCR0huZWNNbmk0aFpRUzAzVVBDejFRZi1aOC1ib25CWUlSYzJtX1JjcWJubG1sbUl3VmNfREEyMGVFcHpHRG1iMzdJX2NXTHZUU05qQWM3Qml4SFZybzJCUUY5b25teDM3X3F2Tk5kRm80aWQzSUNIQXRyMUxFdzlBYXBIbUtOd29oRzdNYmlRWDgyY3NsNk9CQVBrc2pZTkdhRFJDb1FsNG5LaTJWaGdDZzlRWS1lWWs3NmNwZm05NVJ4NGZpWUV6eXlrV3RYN1ptOGthYTZqbjBraHc?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T17:03:00.000Z",
-        "summary": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter 24/7 Wall St."
+        "published": "2026-11-30T15:32:17.000Z",
+        "summary": "Anthropic's Revenue Is Growing 1,206%. Here's the Stock Price That Justifies It. The Globe and Mail"
       },
       {
-        "title": "Anthropic’s Claude Can Now Turn Artifacts Into Installable Mac Apps - Appleosophy",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xbG1aNjZ0MldfYWdXXzJfLURiUkhSd3dhRHFTdG16RVZLQ1lnMFB1LUtZbzRZdW9aNHZJa0M1cTVIeml1Rll5R2Naa05JUQ?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T16:40:08.000Z",
-        "summary": "Anthropic’s Claude Can Now Turn Artifacts Into Installable Mac Apps Appleosophy"
+        "title": "Amodei Endorses Burnham’s Push for Global AI Safety Deal",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
+        "source": "Bloomberg",
+        "published": "2026-11-30T15:18:46.000Z",
+        "summary": "Anthropic PBC chief executive officer Dario Amodei endorsed a push by UK Prime Minister Andy Burnham’s to place global guardrails on artificial intelligence, saying: “no company or country can do…"
       },
       {
-        "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T15:59:33.000Z",
-        "summary": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy Wccftech"
+        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "source": "The Verge",
+        "published": "2026-11-30T15:15:41.000Z",
+        "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with…"
       },
       {
-        "title": "Claude Superpowers: What It Is, How to Install It and How to Use It - Fello AI",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9td19WRzVLREpWdGpqaEVHWHVFRExFMWFQRHVzM3hLbVM0dmFhZFdRbTlYT2lwczRtanc2dVA3Y2dqdWVKZElOZnc1eEFucm5W?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T15:26:30.000Z",
-        "summary": "Claude Superpowers: What It Is, How to Install It and How to Use It Fello AI"
+        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "source": "The Verge",
+        "published": "2026-11-30T15:10:04.000Z",
+        "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei…"
       },
       {
-        "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5",
+        "title": "Anthropic's Next Model: Pretraining Delayed to January - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41M19BWkl1WDRBVEVRYzF1R3lBdG9MN3pRcmw5eUFqRWtoOFBYNXFDZnZ0U0V6dEVNbHg1M0xFVzVSbUF2TzVxZ3RrbFJ6RkE1d1VJUGs1dUcwVW9nRmd4VkpaZXc2RjM4eUt6bzc2QXdwZTFGcW5PMUlqVzg4UQ?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T14:18:00.000Z",
-        "summary": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work MLQ.ai"
+        "published": "2026-11-30T15:09:20.000Z",
+        "summary": "Anthropic's Next Model: Pretraining Delayed to January OrcaRouter"
       },
       {
-        "title": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T14:16:38.000Z",
-        "summary": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? Forbes"
+        "title": "Anthropic Delays AI Model, Urges Rules to Slow Development",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+        "source": "Bloomberg",
+        "published": "2026-11-30T15:09:19.000Z",
+        "summary": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of…"
       },
       {
-        "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" - The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3VhWkRyX0hTdElnZVdHRGpqZ21fdWhwZEN3aVplTVhRVmMwdG9RTDNUVjlWRk16UVZKS1FWdHRrcU5FcXRKOUVqNEh4YnB6MVNxblNMTEZpMVdZbzNwMkhpOFZ6T1JucWVtVjlMTWc2SktVSk9MS3dwaUNuQTRVUW5OVklXN2JSbWJzMGNIQUNidENkMXFXcUZsWjMtT25VLXc?oc=5",
+        "title": "The TechBeat: Claude Fable 5.2: Why Anthropic's Most Expensive Model Can End Up the Cheapest (11/30/2026) - HackerNoon",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xV0pJYUVraElUTW1Pb2VKS2NEV1lIekc3b1lqWW5JcHJ3bVp4MUhJTWpCMS15X1pIYk5ORTlzTDdZSVJ2Y0lTM01VbnA3WDNZY1plaQ?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T14:00:22.000Z",
-        "summary": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" The Decoder"
+        "published": "2026-11-30T15:08:55.000Z",
+        "summary": "The TechBeat: Claude Fable 5.2: Why Anthropic's Most Expensive Model Can End Up the Cheapest (11/30/2026) HackerNoon"
       },
       {
-        "title": "Anthropic Denies Claims That Claude is Trained To Sabotage Work - Deccan Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFJmMEFQQU5rRWxjb0dXS041UEhoWTNFdzFteW9mb19NUkRBdHF3V09Gai1seFNZV2UwcjVkWkZueHJad0VFM255dllWQ3JLMU5XWF9rdU9KTDhOZGRsN0RZM2Z4c3FnYTFVeGxIS090NHNQMVVSeDlpcjFwalRRNUVBbHpnT2cxcDBocTlPeFRoUS0xaFFTNXVFWUZEN0N1d01PN1RtRVRVV2FmaHBxWdIBtgFBVV95cUxOWjdwSUh3aDBtaWhlSXMxOU5vZFd1dUpZZGk3dmdpcWE5YmRzRVFFQWlZZlc0MUc3eE1oUU9ES28tVGxLeUVxZHJ6cEVBaTVnY290SmZVcEVtbWhHWEdmRUxTZVN1QVBtR3FwUGc5UXppa2Rvb05NNlJrQWxYYzluOXBhNHRqLVlYS2t4X2d6am01NWdXdXVueGVkN19BV0ZhRVByd1hOVlE4R0YzSFk2Uk5lR1BVZw?oc=5",
+        "title": "Anthropic Adds Match-Trader to Claude Directory as “First Trading Platform” - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdHVCbDZtQS03Yk5IV0l3MHJWWEtEbWRtM2tRN0k5YTFmU1MtdWFQOUNxd0d2Q2VOSjVKdjBwaktuWnNYS2FGOW5PMk5zMGFCVzJNV1VuMzhYQnMwY2FWdVRnMTBSbDJmbjEzNl9PazVPUnFMTEpWLUdrdlloVUdsdWJVdHpUM3JkSG5xYk9UbThDZklKLTNlS19qMVRFcjk3VDlpaTlhSTZrZ3A3ZnE4UTlraWY3TEFZRXFtOHlDZ0xWSHV3LXFHLQ?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T13:09:22.000Z",
-        "summary": "Anthropic Denies Claims That Claude is Trained To Sabotage Work Deccan Chronicle"
+        "published": "2026-11-30T15:04:21.000Z",
+        "summary": "Anthropic Adds Match-Trader to Claude Directory as “First Trading Platform” TradingView"
       },
       {
-        "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
+        "title": "Anthropic brings restricted Mythos cyber AI to government security teams in AWS GovCloud - Superpower Daily",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ0NJTDBiek1mUkV3MXQyTVlsbk9GR3JCUWZnbi1PSDVHXzdKVlY1bTlnSmVFSnBQUUladGJUMEdJZlY0SHZJOVVfSHJyMDZuSFp4ejRFSGxmLUVtQTZSbmd3T19fanU4NW8yX2JFXzVWVmVOVy1RWnJkRnhHQmZwdmF5emxkYnRVdkl5TUV1bWo1TTV5TUZhcmxoeDRybFZRUGNkbURSa3Bfdk5IaVhIZGk1R2VJbzFveGVGUDhqUQ?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T12:37:38.000Z",
-        "summary": "Anthropic rejects claims that Claude sabotages coding work tied to AI development The Decoder"
+        "published": "2026-11-30T15:00:47.000Z",
+        "summary": "Anthropic brings restricted Mythos cyber AI to government security teams in AWS GovCloud Superpower Daily"
       },
       {
-        "title": "Anthropic: The AI Model Moat Is Here - UncoverAlpha",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
+        "title": "Anthropic.com Record $107.3 Billion IPO Highlights the Talent Behind Claude AI - WBOC TV",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOX2lERVBWb29qVVIzU3RtUS14N043N0lwN1hNRDJqcjQ5VHNSbXZLVXNoVWtzdjNUZzhNQXplR200cHZMTU5iYlppRVRvS2g5TEVaMHRiT1RUTUNZRFBCYWU5UVRlR1ZJWUdyd2YzSnh2OUZXNnJoYndyY2Vqa0VpUVdsMTIzcVhIcm4xRVR0RzhuekJIUDNYUG1MWHBxMTJCRDhDa09yMmQzT20tM1JPaXNyc0pnU3pNY2JWVVQxbktYSEdMRnpRS1EtYjJXeUd6WXBvMnFweTBXU2ZTQUU5OU8wMVVYZm84OTRwTkxMZEQtWEszM3JPbHp4WmVEa2wxbU5fMC13Q2k2Tmc?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T12:36:14.000Z",
-        "summary": "Anthropic: The AI Model Moat Is Here UncoverAlpha"
+        "published": "2026-11-30T14:52:12.000Z",
+        "summary": "Anthropic.com Record $107.3 Billion IPO Highlights the Talent Behind Claude AI WBOC TV"
       },
       {
-        "title": "15 Frontier AI Models Ranked: Opus 5 Led at 63 Before 5.5 - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDBzTUJUeTNoX2xpR3NfNnpoQlNHQjlEM2otY1BlZHN2bFVEQ2t3TnhvdkVxZkpDSVVnVDAtdWpiVHNjLTdpT1ZkdDJFamx1OS1VMDc5S2ZUV2dKVWpJZkNvUmhUdG4yUlNIWVpKWFZ2VW9lZlJkYmpuU3NSd1MtbHRnZnpacmxPYmNQQmlR?oc=5",
+        "title": "Horizon Drive: 3,151 Likes, 0 Proof of a Secret Claude - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenZwc21yb0x5NjZ2RGZTLTF2V2VXR2NES29fWWZrX3RtMXNCaGIzVk1lRTVRNlFyd2ZjYU5YTjFpNnU3RGo2cG5pU2hZbDFLWklGclAySklQcFRMbkdsMTBmbnJsSUFVYWk5MEFOVDI4T0VxNnZHaThJVjBSMGhiRVBUOWFJNC15SjFvdG56QkNnYWJ3U0Fkc2drcUhfUDVN?oc=5",
         "source": "Google News",
-        "published": "2026-11-29T10:00:09.000Z",
-        "summary": "15 Frontier AI Models Ranked: Opus 5 Led at 63 Before 5.5 shattered.io"
-      },
-      {
-        "title": "Anthropic Researcher Karpathy Turns Claude Code Loose on 31 Federal Data Sets to Build a Civilization-Style Map of America - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50RWFsMXpGWk5QTmNscmp5VnpLNEVnTFB1MFl6eFkycGZmTmdMYTJJVG9janlWTHVTcnZrR2dCMVJwMG5icEVYZkdMd2lvRXp0aWxHamZ0LWhWelZFQjVEUDZYai1XSFhkVmJ0cVZZS2lFM1dRVHc?oc=5",
-        "source": "Google News",
-        "published": "2026-11-29T09:05:00.000Z",
-        "summary": "Anthropic Researcher Karpathy Turns Claude Code Loose on 31 Federal Data Sets to Build a Civilization-Style Map of America BigGo Finance"
+        "published": "2026-11-30T14:48:39.000Z",
+        "summary": "Horizon Drive: 3,151 Likes, 0 Proof of a Secret Claude shattered.io"
       },
       {
         "title": "Claude Code's Code Mode: 37% fewer tokens in one test",
@@ -676,6 +687,17 @@
     ],
     "youtube": [
       {
+        "title": "Fable 5.2 costs 2x per token. Anthropic says half per task",
+        "url": "https://www.youtube.com/shorts/FHskZ3f_0Mg",
+        "source": "Stefan Rows",
+        "channel": "Stefan Rows",
+        "channel_id": "UCDqZyVCTwg9UyRWKgQ7Gizg",
+        "video_id": "FHskZ3f_0Mg",
+        "thumbnail": "https://i.ytimg.com/vi/FHskZ3f_0Mg/hqdefault.jpg",
+        "published": "2026-11-30T17:00:23.000Z",
+        "summary": ""
+      },
+      {
         "title": "Introducing v2.video, the GitHub for agentic video editing.",
         "url": "https://www.youtube.com/shorts/xU3WIlGhcqs",
         "source": "Riley Brown",
@@ -993,17 +1015,6 @@
         "thumbnail": "https://i.ytimg.com/vi/WIW4RY0HYmI/hqdefault.jpg",
         "published": "2026-11-12T15:00:39.000Z",
         "summary": ""
-      },
-      {
-        "title": "FULL Claude Marketing Tutorial for Beginners (3 HOUR COURSE)",
-        "url": "https://www.youtube.com/watch?v=TtIIuBbhCuk",
-        "source": "Productive Dude",
-        "channel": "Productive Dude",
-        "channel_id": "UC3LCokV1C_1HGI4W5rftmvQ",
-        "video_id": "TtIIuBbhCuk",
-        "thumbnail": "https://i.ytimg.com/vi/TtIIuBbhCuk/hqdefault.jpg",
-        "published": "2026-11-11T14:30:19.000Z",
-        "summary": ""
       }
     ],
     "tutorials": [
@@ -1168,18 +1179,6 @@
         "video_id": "VnJiHSS5Pjk",
         "thumbnail": "https://i.ytimg.com/vi/VnJiHSS5Pjk/hqdefault.jpg",
         "published": "2026-11-12T19:49:16.000Z",
-        "summary": "",
-        "tutorial_kind": "video"
-      },
-      {
-        "title": "FULL Claude Marketing Tutorial for Beginners (3 HOUR COURSE)",
-        "url": "https://www.youtube.com/watch?v=TtIIuBbhCuk",
-        "source": "Productive Dude",
-        "channel": "Productive Dude",
-        "channel_id": "UC3LCokV1C_1HGI4W5rftmvQ",
-        "video_id": "TtIIuBbhCuk",
-        "thumbnail": "https://i.ytimg.com/vi/TtIIuBbhCuk/hqdefault.jpg",
-        "published": "2026-11-11T14:30:19.000Z",
         "summary": "",
         "tutorial_kind": "video"
       },
@@ -1666,6 +1665,13 @@
     ],
     "claude_learning": [
       {
+        "title": "Fable 5.2 costs 2x per token. Anthropic says half per task",
+        "url": "https://www.youtube.com/shorts/FHskZ3f_0Mg",
+        "source": "YouTube · Stefan Rows",
+        "published": "2026-11-30T17:00:23.000Z",
+        "summary": ""
+      },
+      {
         "title": "Introducing v2.video, the GitHub for agentic video editing.",
         "url": "https://www.youtube.com/shorts/xU3WIlGhcqs",
         "source": "YouTube · Riley Brown",
@@ -2023,6 +2029,13 @@
         "summary": "What's changed Fixed a security issue in how zstd-compressed responses are decoded Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited…"
       },
       {
+        "title": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It…",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#november-13-2026",
+        "source": "Claude API Release Notes",
+        "published": "2026-11-13T00:00:00.000Z",
+        "summary": ""
+      },
+      {
         "title": "v2.1.323",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
         "source": "Claude Code",
@@ -2048,13 +2061,6 @@
         "url": "https://platform.claude.com/docs/en/release-notes/overview#november-12-2026",
         "source": "Claude API Release Notes",
         "published": "2026-11-12T00:00:00.000Z",
-        "summary": ""
-      },
-      {
-        "title": "FULL Claude Marketing Tutorial for Beginners (3 HOUR COURSE)",
-        "url": "https://www.youtube.com/watch?v=TtIIuBbhCuk",
-        "source": "YouTube · Productive Dude",
-        "published": "2026-11-11T14:30:19.000Z",
         "summary": ""
       },
       {
@@ -2147,13 +2153,6 @@
         "source": "MCP Servers",
         "published": "2026-10-25T06:00:36.000Z",
         "summary": "Servers refactored to modern era This release refactors all the servers to support the modern era spec, while still answering legacy era clients as expected. Packages Package Version Registry In this release…"
-      },
-      {
-        "title": "v2.1.0",
-        "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0",
-        "source": "MCP Servers",
-        "published": "2026-10-25T00:03:20.000Z",
-        "summary": "Security fixes v2.1.0 fixes eight vulnerabilities in three servers. Upgrade @modelcontextprotocol/server-filesystem and @modelcontextprotocol/server-everything to 2.0.1, and mcp-server-fetch to 2026.10.24. Package…"
       }
     ]
   }
