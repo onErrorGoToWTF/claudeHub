@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:29:20.656Z",
+  "generated_at": "2026-12-06T01:17:56.231Z",
   "version": 1,
   "sections": {
     "updates": [
@@ -7,7 +7,14 @@
         "title": "Joint Statement Cryptography",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "source": "Anthropic",
-        "published": "2026-12-05T17:20:17.324Z",
+        "published": "2026-12-05T19:47:04.749Z",
+        "summary": ""
+      },
+      {
+        "title": "Measuring Capabilities Pacing Frontier",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "source": "Anthropic Research",
+        "published": "2026-12-05T19:46:51.669Z",
         "summary": ""
       },
       {
@@ -22,13 +29,6 @@
         "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
         "source": "Anthropic",
         "published": "2026-12-04T19:59:32.280Z",
-        "summary": ""
-      },
-      {
-        "title": "Measuring Capabilities Pacing Frontier",
-        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-        "source": "Anthropic Research",
-        "published": "2026-12-04T19:19:20.399Z",
         "summary": ""
       },
       {
@@ -146,11 +146,40 @@
     ],
     "news": [
       {
-        "title": "CEO claims Anthropic’s Claude chatbot ‘sabotaged’ his AI dating app with woke ‘ideology’ - New York Post",
+        "title": "I connected Claude with these apps; my Android phone became smarter overnight - Android Police",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWNVMFFfQVVzVlBzUDc2S0Z1RUpfUV9CdjZkRlB2ZGVzaUdwWGtCSlMxaFZFZFRHSklqRlVvTkp0b3hKb0hRSVV2NjA4VnhzUzhEb2lnT2NfcldNamFUX1ZVXzlhWnJraUhRc0VIa2pCOG14RUs1NUJyTmxrNTVMQlJ3TDJtZ3R2b3NweXBUamxRZEI5RG5TRmJCb05qT014cVBRTi03U1Q?oc=5",
+        "source": "Google News",
+        "published": "2026-12-06T00:00:00.000Z",
+        "summary": "I connected Claude with these apps; my Android phone became smarter overnight Android Police"
+      },
+      {
+        "title": "Anthropic is not living up to its ideals",
+        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+        "source": "HN · 259↑",
+        "hn_id": "50777628",
+        "published": "2026-12-05T20:43:01.000Z",
+        "summary": ""
+      },
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch",
+        "published": "2026-12-05T20:22:40.000Z",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      },
+      {
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge",
+        "published": "2026-12-05T19:49:32.000Z",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of…"
+      },
+      {
+        "title": "Anthropic’s ‘woke’ Claude chatbot ‘sabotaged’ app by removing race preferences - New York Post",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEZUbHNReWVIMGtBNEZCUHVsNU5PZ0JIYmxHZXFHNjNGV0t4bVBKQmVlMEtxd0UyTk5ING9UUmUteDJ0WjBfeUpYaVYybE1PZjV1ZWh4YlhUS3VVMWhWOFBoaHM1c19kZ2VMV3lvT09hbkdTTmJ6cW5oZWYzLWFvLURKNGdlQmt0MEZsOFVwYTJvZkdfMHMtdFlVaVFHcGxLaXc?oc=5",
         "source": "Google News",
         "published": "2026-12-05T18:12:00.000Z",
-        "summary": "CEO claims Anthropic’s Claude chatbot ‘sabotaged’ his AI dating app with woke ‘ideology’ New York Post"
+        "summary": "Anthropic’s ‘woke’ Claude chatbot ‘sabotaged’ app by removing race preferences New York Post"
       },
       {
         "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
@@ -176,7 +205,7 @@
       {
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
         "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-        "source": "HN · 86↑",
+        "source": "HN · 90↑",
         "hn_id": "50775658",
         "published": "2026-12-05T17:24:50.000Z",
         "summary": ""
@@ -184,7 +213,7 @@
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "source": "HN · 179↑",
+        "source": "HN · 873↑",
         "hn_id": "50775641",
         "published": "2026-12-05T17:22:31.000Z",
         "summary": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry..."
@@ -211,7 +240,7 @@
       {
         "title": "Nepotism at Anthropic",
         "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-        "source": "HN · 43↑",
+        "source": "HN · 48↑",
         "hn_id": "50774350",
         "published": "2026-12-05T15:16:06.000Z",
         "summary": ""
@@ -229,19 +258,19 @@
         "_kind": "news_video"
       },
       {
-        "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints - TestingCatalog AI News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlh2Ml9SWDhEZmxWelM2X1hXN2hmNVJHbm9wb3hWUWJmemZUNGp6Yzh6SXJneDVtam9aOWc3eUFuZjVCRkxFRDk2YVNGSVM4bXRmVnNRR1NSMExncFAtNHZTZTd1Xy1GRy1aTTB1M1JSRGQ3QU9tOEJBdnpHQk1iUFNIbU85NXVjdjE3ckxfVUkxaHM?oc=5",
-        "source": "Google News",
-        "published": "2026-12-05T14:30:26.000Z",
-        "summary": "Anthropic tests new Opus Next and Sonnet Next checkpoints TestingCatalog AI News"
-      },
-      {
         "title": "Claude refuses to share information on Dario Amodei's wife",
         "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-        "source": "HN · 146↑",
+        "source": "HN · 154↑",
         "hn_id": "50773686",
         "published": "2026-12-05T14:04:26.000Z",
         "summary": ""
+      },
+      {
+        "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast - The Decoder",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
+        "source": "Google News",
+        "published": "2026-12-05T13:32:45.000Z",
+        "summary": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast The Decoder"
       },
       {
         "title": "FT Reports Inadequate Protection of OpenAI and Anthropic Against State Hackers - ForkLog",
@@ -272,20 +301,6 @@
         "summary": "Daiichi Life to Deploy Anthropic's Mythos on 36.5M Records AI Weekly"
       },
       {
-        "title": "Claude for Education: Price, Schools and vs Claude Pro - Fello AI",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tNDB1NmhhUzNEeUNfR2ZoWXhRR1Z1Q0k4MGJBSk9wbEFhX2RmcVhPRzFuUF9sOFJMUGVsc19xQWpfSUlJWmJqR3QtdWhSX2w0a2pB?oc=5",
-        "source": "Google News",
-        "published": "2026-12-05T07:10:12.000Z",
-        "summary": "Claude for Education: Price, Schools and vs Claude Pro Fello AI"
-      },
-      {
-        "title": "Adobe and Microsoft Face Anthropic's AI Push, but Only One Looks Well Insulated - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpN0NHY0cyLWNjR2JValB6b2dVdDRVWFdBODhsaEo5UVRHdk9qV0hVa3h3VF83djJMSzdFZndOS2xWdnhxcjBIWVlkTHU1dVZSdmZaOWEzb3RqVHlDTzBQN0hiYWdONGtFakI5V3BJMmxMNW5mWWc?oc=5",
-        "source": "Google News",
-        "published": "2026-12-05T07:10:03.000Z",
-        "summary": "Adobe and Microsoft Face Anthropic's AI Push, but Only One Looks Well Insulated BigGo Finance"
-      },
-      {
         "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. - Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWVmVENhMm5UTS13a0QzY2N1MGFpVURfUjVBS2w1Q0tNNGJLbnpBRC1sVkhWbDNKSllfUWZkR3VZdVJteF9oVTctX2xTcXZaOWV6U21sSHN1a28wcDh4cDhIQno4bFpSc0RVYVM5OUJkT1RFRVdBcDlWa2x1OHNTSGxCZHlDR1ZLWHVvN2J5RFJfak5MeGVmdVJRVmFMT2F3MFo0?oc=5",
         "source": "Google News",
@@ -293,11 +308,11 @@
         "summary": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. Yahoo Finance"
       },
       {
-        "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYWZHZExjUmduM2Jzbk9CNlZTREF3ci02S2EyUGw2bXRaeC00Rm9qSmdmamFnSXYxQURWdGdpajhmc21HMWV6MVNGUjBLNkxFUlF4S0tBQlB1NHJhMldsLVI3NnNob3dld3lBQmVqcU9kM1I0S2s1aVVsb0g5Uks4WDFtRFNYNWRm?oc=5",
+        "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlp5ZlVVZWtDZjY4VEI3cWNucWJIWndsXzVHVmM2MGxYRnRRT3BmTmdyNEpjaGdkeHA4aUl6OUtkVndOQXdPZ3VNeWFUMDBGTTFDdXNtcmVpR0c0clNCdHNGVVhfT2Q1SXlVT0hmVVM1VkFFa29mQXFvbG5ncGhPY19WWWhmTno1NDNQMGhnY1Z2eTFhbzBnamtCeUtKUy1RVVRRNnpGRWltY3ktYmktZVNhRVhmTTdRUUZ5c0RNYnJ5YVgy?oc=5",
         "source": "Google News",
-        "published": "2026-12-05T06:13:00.000Z",
-        "summary": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. AOL.com"
+        "published": "2026-12-05T05:53:02.000Z",
+        "summary": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me. The Motley Fool"
       },
       {
         "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers - The Defiant",
@@ -307,40 +322,12 @@
         "summary": "AWS Brings Anthropic’s Claude Into Customer Data Centers The Defiant"
       },
       {
-        "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-05T02:15:46.000Z",
-        "summary": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means OrcaRouter"
-      },
-      {
-        "title": "Anthropic Model 4: Inside the Unreleased Claude at 178.6 - OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
-        "source": "Google News",
-        "published": "2026-12-05T02:07:56.000Z",
-        "summary": "Anthropic Model 4: Inside the Unreleased Claude at 178.6 OrcaRouter"
-      },
-      {
         "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
         "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-        "source": "HN · 40↑",
+        "source": "HN · 42↑",
         "hn_id": "50769329",
         "published": "2026-12-05T01:54:12.000Z",
         "summary": ""
-      },
-      {
-        "title": "Could $25,000 Invested in Anthropic Help You Retire Early? - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2xrSHd4N3dmMmlaZ3E2b2lYY0JsY0pTc1ZMTHRpdUJ6TmE3bE4yZW90YkdnanZ6amRGYXNoWTcweF9KN1hvOFpiSTZ1N2NWN2ZhalcwWENUTVRvODBqVXIyQkJuNUxXbXRtTjFTc1ZqbnU1R0otcnRHYkxjT0hfM1RZUEJKel9rZkxxS0U3TXNBZklLWFEzV0xyalowYjNS?oc=5",
-        "source": "Google News",
-        "published": "2026-12-05T00:32:00.000Z",
-        "summary": "Could $25,000 Invested in Anthropic Help You Retire Early? The Motley Fool"
-      },
-      {
-        "title": "Claude compute threshold: What Anthropic’s 2026 claim means - NeoTeo",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVRZU195SUQzY2ZWTU9sSDJlbDNjZ1RiWGdUbklnM0lRQjFoRWxfVEVpa2YydFg5OFc5cmdPZkdkLVMyVDJjVTdDaEZFUW4tcWd6RDVWWkdBUGROdDQ5QjZWWGdmNXZPbTBtNU9waktIMkVqRG1CMVFSRFpOc2xkYlBrMzd5aFZZUTdJ?oc=5",
-        "source": "Google News",
-        "published": "2026-12-04T23:56:34.000Z",
-        "summary": "Claude compute threshold: What Anthropic’s 2026 claim means NeoTeo"
       },
       {
         "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance",
@@ -348,6 +335,20 @@
         "source": "Google News",
         "published": "2026-12-04T23:17:02.000Z",
         "summary": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks Yahoo Finance"
+      },
+      {
+        "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5",
+        "source": "Google News",
+        "published": "2026-12-04T23:03:36.000Z",
+        "summary": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits The Defiant"
+      },
+      {
+        "title": "Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+        "source": "Google News",
+        "published": "2026-12-04T22:09:26.000Z",
+        "summary": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog"
       },
       {
         "title": "The Hidden Reason Claude Code Apps Aren't Done",
