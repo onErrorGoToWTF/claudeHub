@@ -1,13 +1,34 @@
 {
-  "generated_at": "2026-12-09T13:48:57.886Z",
+  "generated_at": "2026-12-10T04:44:37.102Z",
   "version": 1,
   "sections": {
     "updates": [
       {
+        "title": "Working Papers/2026 02",
+        "url": "https://www.anthropic.com/research/working-papers/2026-02",
+        "source": "Anthropic Research",
+        "published": "2026-12-09T20:36:35.215Z",
+        "summary": ""
+      },
+      {
+        "title": "Working Papers/2026 01",
+        "url": "https://www.anthropic.com/research/working-papers/2026-01",
+        "source": "Anthropic Research",
+        "published": "2026-12-09T19:25:39.378Z",
+        "summary": ""
+      },
+      {
+        "title": "Multi Agent Governance",
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
+        "source": "Anthropic Research",
+        "published": "2026-12-09T18:26:33.003Z",
+        "summary": ""
+      },
+      {
         "title": "New Dwarf Planet Hidden in Public Data",
         "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
         "source": "Anthropic Research",
-        "published": "2026-12-08T19:53:10.318Z",
+        "published": "2026-12-09T16:08:25.566Z",
         "summary": ""
       },
       {
@@ -121,204 +142,186 @@
         "source": "Anthropic",
         "published": "2026-12-02T03:00:59.138Z",
         "summary": ""
-      },
-      {
-        "title": "Claude Opus 4 6",
-        "url": "https://www.anthropic.com/news/claude-opus-4-6",
-        "source": "Anthropic",
-        "published": "2026-12-02T03:00:59.137Z",
-        "summary": ""
-      },
-      {
-        "title": "Claude Opus 5",
-        "url": "https://www.anthropic.com/news/claude-opus-5",
-        "source": "Anthropic",
-        "published": "2026-12-02T03:00:59.136Z",
-        "summary": ""
-      },
-      {
-        "title": "Claude Corps",
-        "url": "https://www.anthropic.com/news/claude-corps",
-        "source": "Anthropic",
-        "published": "2026-12-02T03:00:59.135Z",
-        "summary": ""
       }
     ],
     "news": [
       {
-        "title": "Anthropic restricts Claude from building new ways to break encrypted code - The Washington Post",
+        "title": "Anthropic bans users from using Claude to break encryptions - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU204TnZhek1xSnFWemQ0ZWl3VHFCUERNcGF6ejRHbUtNdVJ4OTZtc1A5QXB5QkswU3dVYnp6TWJjYWZ3NS0wME5xeTlTQjR0blZCbE42OV9YaFVoSUFkazNCcXJLamR3WmRwaE8tVTF5ekNJVmxWcE1SdXAxVEJBRGVZd1Z2WHNJM0E?oc=5",
+        "source": "Google News",
+        "published": "2026-12-10T01:41:00.000Z",
+        "summary": "Anthropic bans users from using Claude to break encryptions CBS News"
+      },
+      {
+        "title": "Anthropic bans Claude from being used to crack encryption - The Washington Post",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T13:42:38.000Z",
-        "summary": "Anthropic restricts Claude from building new ways to break encrypted code The Washington Post"
+        "published": "2026-12-10T01:26:41.000Z",
+        "summary": "Anthropic bans Claude from being used to crack encryption The Washington Post"
       },
       {
-        "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know. - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUXZkVmpycElXWVFfai1GRXlNZzVlRFVJN2xaRFVnZXRiQkF2eTc5OTlINWcyYTFjQ3ZUR3NwUW94emJ6T2JvUlo2UWgwYm9SZ3Q2dXItaWc4UXFnS0pWdjVnSGZtNFFPX0xscDJLSERmOEdiOFZPUkZ5bUdzcUYxSmdwV1VqOTZ1WjEyQmIzbVhVV0RIZ1hYWi11Y1FLTFJOcDVwOHpLRUdjTW9RNUpEUi0xSmZQTzNlVGtQczdkR0RKVlM4b2F5Zm80Z25WQktDZmFHYmlwc0pFM29IT2UxU1hrSXFYMFl4R2RVcjdhR3VqTDJxWVp6NjljcGJJb3JQa2gtel9ZLTJIWjZXekthSGxBMXVQd0lyOWlWd3JJbzNJbGczLXc?oc=5",
+        "title": "Anthropic locks Claude out of breaking encryption - Digital Journal",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUhuckU1T3ppc3JxQzNjRlJESTJzZVdzbDltZW1KVmJGYXFkOTg4RGRkUmRLZC1nZy12SXhsQWdYOTZnVVBfQVFIVTB1QmhreXJTdmNKVVdObExtMEM0OXk2a0s3TVBBelh0Mzg0OERPa096WnVqOXR2bmNTbklLOGx6SG5seml2MHBtRzVseUdUZEU?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T13:34:47.000Z",
-        "summary": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know. The Globe and Mail"
+        "published": "2026-12-10T01:24:06.000Z",
+        "summary": "Anthropic locks Claude out of breaking encryption Digital Journal"
       },
       {
-        "title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know. - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjlQZnF0M0tnM2hmaVJKUjZsYXZrWXZJS01PSVk1WUJiS2d2dEIxN3dRbUFoQVl1ZEFiT1piOVRhX3RUXzFPSVhQLTJOMllOcUdmUkJmV29RMmpWVjBsSGhUa2ZVRTNQQzIzQTBjR0kzU19KbmE0LXNOWUVFVHVFT1hEM25YdkEzR09EMWxvYWFHVF9Ra0k0Qkw3TmxLQWY4eEl0R2thWVdoZ1pKUXNndlBMdFRuS0hoWTlrM2FnUVNwZk15WDFwc0l5c0J0RzZhcDhYelJ1S1d2NGtjQl9Wcy1RYVJuRk56RFE?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T13:08:01.000Z",
-        "summary": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know. The Motley Fool"
-      },
-      {
-        "title": "ANT stock slips in premarket as Anthropic announces Claude encryption curbs - Invezz",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaTFqTFdkVnhxY0N1WE80WU9vZFRIX3NmMkJDY19iX0xNWWFhSnMyQkpUalpIS0Q0eWRnQW5nQWlfV0dSbURIRnNfVDQya2dGMUJzUHQ1b0QxQ3h1VVQ4TUtaNUhILVlEa0g4ZHV5TWU0U1lxSDVINnVXU0l2d1BkZ2g0d2pwUkN5aS1kaFZrYVYySWw1Qlh6UVVqdUtOMEhlcTNBeUhubWx2aENNZlRucEE5Mk4?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T12:59:35.000Z",
-        "summary": "ANT stock slips in premarket as Anthropic announces Claude encryption curbs Invezz"
-      },
-      {
-        "title": "Anthropic Limits Claude’s Ability to Find New Weaknesses in Encryption - Security Affairs",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUF2NnAyYkZYc2ZuZVN6TE1YRjZmeTMyeW1lQ0lGUGZ3LW43NDNyeTV1VDh2cjZwblkxMzJtelJ0bjJrZkhDVDdtV0RHcnVYUXFTa253NEV3bnQycFdqNnRBU0ZNMXBSQzNGSEpGYU5JRU1selVTNkpCaDZQY3VCQVhOb0d1d0ZSNV9jM2ZSMEVLRVhHNGcxSlNNVHJZZnhMX2tKQkphM2VyZnEwY1BPU09fclFGRjJV0gG-AUFVX3lxTE9LUE0zNGRFZndzMnpKNEFsb1VDVXhjWVpMblhDakN5MERlMUNkR1UwZWlYNDVXLVYwdjV4eGtSVU9pclc2MEtTUXN4VXVoYVltamQzMG11UHExSzVKUXNWTlJoaWd6RE9TV2FaU21wNnk2MzVia0M0Uy1BNFlxSVMwN3F2cnM1M0lBNVA3cUdwZVg2Z25WdWdJb0F1SFBGdkFLeVNJTzdLb0dKQjR1QzhXSGNGaXJidW5FTU43d2c?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T12:56:39.000Z",
-        "summary": "Anthropic Limits Claude’s Ability to Find New Weaknesses in Encryption Security Affairs"
-      },
-      {
-        "title": "Anthropic's Claude helps identify potential new dwarf planet (ANT:NASDAQ) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaThLX1hYTGxVX1R2NU10VkRMeVJ0bFI2aFVSMWhwZ2tZVUtydzJuaXlXYlJlMVBuWTVOQ0dFVGhDZ3RGR0FTYWpHYVdMcEtEaEpBSkNJbjctU2JCTjRjamJFa0o1SWZpc3BkWVY5akx3Q2JtUUlkWjRHdDRjVV9yRkhlRFJGOWQzMnBTVzhtWlNEb2hGM1FKYVVGeGg1Zw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T12:16:17.000Z",
-        "summary": "Anthropic's Claude helps identify potential new dwarf planet (ANT:NASDAQ) Seeking Alpha"
-      },
-      {
-        "title": "AI Cryptography Breakthrough: Anthropic Restricts Claude as Chrome and Edge Prepare for Security Shift - Brave New Coin",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkF2UEJfOXlNQmxxVXJQZXIxYXhvYWJPaWU4QjZWX3BiQ0trWGR4cEZKTTE4Zm41WGRoTnRGaEdERmJlTk8tV252RHotMlg1S1hjTkhSNG9nVnpVUHEwMldHTGZydnVZNlg4UGc5dlFtdXJTUzAtZE9ZeEJCQVQ0OGppaEhEVUZxTWhHSEpjMUNhUUZ4azk4V21Kc3dpSjRKbERLb3lhQXNuM2dodVo3MkFuaEp3Qmt0VVdxdWZGaEdtU042VklidGQ1NVRVUng3?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T12:15:18.000Z",
-        "summary": "AI Cryptography Breakthrough: Anthropic Restricts Claude as Chrome and Edge Prepare for Security Shift Brave New Coin"
-      },
-      {
-        "title": "Anthropic Forbids its AI Claude from Attacking Crypto Security - Cointribune",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWFMeHBMTHZmNHM0aTkyUi1yRW9rdWNSYmt6RnBDVXRWOFVaUGJRUU1DYVE4S1VuNkg2SVZJWGdRc1hwQU9Kc1o0N2Z4NFNfaFB4X2RacjB4bE0tSnVoazQ4NGl0UUQtV2hTcjQxSDBIQXNUVUVCX2FYdjlkaTNkZ19ZbERvZzlfM2pXLWNXbTRjUG1wQkptdGx3?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T12:05:00.000Z",
-        "summary": "Anthropic Forbids its AI Claude from Attacking Crypto Security Cointribune"
-      },
-      {
-        "title": "Anthropic Bars Claude From Hunting New Encryption Attacks - unchainedcrypto.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajJwbWVlNU85Skg3SHl6ZjlWT0hzT0dOSXVGSFpLWFB1c3MwVFk5QkNnWjJrUlpmVnRxLUhCVnhJUlRCSmxmMk1fVVF5NFZuVkRrdlRHRGhnZm90cUNOOUw5UXpSVmp4RHBpVzF3S0NXLU5WamN4WUI2aElfZWR6d0dzQVllOEo3N1RBM21iRTNHUzhEQWVOU3drUVQ2bER1RVdWa1RsLWpCVm8?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T11:45:00.000Z",
-        "summary": "Anthropic Bars Claude From Hunting New Encryption Attacks unchainedcrypto.com"
-      },
-      {
-        "title": "Anthropic Says Claude AI Helped Identify New Dwarf Planet Candidate In Telescope Archives - Arise News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWY4Zk4wN0dSMjlCamlpZ0pTcDA1eGoyN1huT19QRlBtc0Jta1lGNTJYeDJUVTRBazZjcElJNkFVaGhBMUdGVHJwSXhOX1N3YUU1Q1ZwY1lGWjN0TVVjZDJYc1Y0ZlJpWWlFNFJOQ0NBeXV3cFRhNFZGSFgtZFlPTUZjR0MxOWFLQzZFVFRYcU5SajgtX2l2S2U4TmFLNmFuQ3FyVzE1Zms0RS1WUEpzWg?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T11:32:47.000Z",
-        "summary": "Anthropic Says Claude AI Helped Identify New Dwarf Planet Candidate In Telescope Archives Arise News"
-      },
-      {
-        "title": "Anthropic tests giving Claude agents their own credentials - Help Net Security",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5LTHQxdzQyckZvYllGaktOZ2ZjdGNMR00zcXJxenl2VURKTVlSMEg1TnJFdTNUSXF6bFBVZFFuc3RmRjJYaFlrbXZjdXUzX3EwQkJla3Z3NTdNUk82WFZ1Qm9xVXdFWF8xVk1QSmJuTDREOUNFbkZfbU9nNkIxQkd0LVZ0M2txdEkyeVVFOEN5SDZHdlBF?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T11:05:17.000Z",
-        "summary": "Anthropic tests giving Claude agents their own credentials Help Net Security"
-      },
-      {
-        "title": "Punctua Gets 2 Big Backers: Anthropic and Lightspeed - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnV4Q1hTTWh1NWVIanFhYllRLVFXRC03aWdHWEJTdzF4S2RsWm10cVBJWGZqdFoxTVRSUWFqNmVvVXJoUDRHOWlRSHA1NmJqSW1MUnlra09FcmpoYzBUN3BORUhMcFFpcU81REJxek9kUzNmRE5WaVNXMS13NTZLVDBBS0IwTUljUDdMb1FqTVFFV3p0ZVJkZEF2MUttZjZIckhyRlU2eUg?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T11:04:09.000Z",
-        "summary": "Punctua Gets 2 Big Backers: Anthropic and Lightspeed shattered.io"
-      },
-      {
-        "title": "Anthropic Bans Using Claude to Develop New Code-Breaking Methods - Technology Org",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2NyUHRVSlhVTlBxMXlpOVJYZC1XT2hmekYzVmRaRUtwOW9IYmFNdWdQbUxPYnpld2NWakRZMkxvZk5FaDZFdWsyQW4tcnp5d3BBRVFNWnU0WUpwVVV5RVdEeXhrNF83ZmgySF92bTNxOG1YUnRQYW5HV1NSM3NhUU5EdmpNbm50OV91a3VPeFQzMHJuLVhHWDVJV3RseXlXR1dV?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T10:48:00.000Z",
-        "summary": "Anthropic Bans Using Claude to Develop New Code-Breaking Methods Technology Org"
-      },
-      {
-        "title": "Anthropic’s Claude AI helps discover dwarf planet candidate beyond Neptune - Ednews.net",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWUxYlhjUW9WUDJjam0xYXBrQmd5dUhBXzJtSDU3M0NGX1JWb0FsMWlTM25icDY0bk5pSTRNMDhrXzMta25rT2dHQnZkcWhCTVU5VnRjSm9rZ0pCdlQtWjBfZmN1Q1NpeTNVSjg1M2Q0Nm91cUJCOHBremsxZVg5ZGRSYzdTN01MTThaZ2drcm4wdw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T10:47:00.000Z",
-        "summary": "Anthropic’s Claude AI helps discover dwarf planet candidate beyond Neptune Ednews.net"
-      },
-      {
-        "title": "Our Reporter Tested AI agents. Here’s How They Compare",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-09/our-reporter-tested-ai-agents-here-s-how-they-compare",
+        "title": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
         "source": "Bloomberg",
-        "published": "2026-12-09T10:30:24.000Z",
-        "summary": "Bloomberg’s Natalie Lung spent a month testing agents from OpenAI, Anthropic, Meta, Google and SpaceXSI to see how well they automate online tasks. Here’s how they compare. (Source: Bloomberg)"
+        "published": "2026-12-09T23:29:02.000Z",
+        "summary": "Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC, drawing attention to a deepening cash crunch at the once high-flying AI…"
       },
       {
-        "title": "Anthropic Bans Claude From Breaking Encryption: Dec. 2026 Usage Policy & Post-Quantum Shift - theoptimist.news",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80QzZmS3NSZHFtZGVfRnRTd0JhZ2pYRko2VmxkV1FmczU2Y0VIUi04d21zT0NTQ2x3dzlCUHNPd0RLY1NjYjF0elJUNGhtOTZXTWxod2d2RjN0R0hCZ1pyeGpRQlpKZ3dscUpmcnZIeVhIZVdHY0dyT3ZJLWJmSkE?oc=5",
+        "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development - The Wenatchee World",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRV90dUpYdlNvZVhEczBwWG16UEtSZFpFOXE5dVg5WVlYQjQ5UldfVnFzUTYzS2VuMnJCTGJUOWZOYUxFTDh4bmQxMVN4Yko0TkZFeklUbjBJZ3pHMUJxblZFRDVfaVJ1X0U4ZUJOQ1Bfa25FRUNOUExJRXg5VWM5VmgzNmNNTzlLcU9LdHNWajRibzV3YVdQSUhlV0NSM1RoUFplM1k4ODFOWlIwU2VrMktrT2M4YkVRRkJ0dlhFbjlLT0xUX2lVMlhNWVJWWHBLU1VtSlduVDJLRmRVczhPaWZBRlo4NlpGVE5MSnRXMENBckgtVFBPQkxUR2hBSHRVUVpzYVczUTFUZ1pQ?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T10:07:58.000Z",
-        "summary": "Anthropic Bans Claude From Breaking Encryption: Dec. 2026 Usage Policy & Post-Quantum Shift theoptimist.news"
+        "published": "2026-12-09T23:04:00.000Z",
+        "summary": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development The Wenatchee World"
       },
       {
-        "title": "Claude AI spots potential dwarf planet in NASA telescope data, Anthropic says - Free Press Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzhDbTN2Mkl5OC00VUJCdV84ZFZzeDltYXNkMGtFM05WMlVzOEtLSDZybjE2aEh0Zm05QmlzbVFYWVB3MUZiNzRCNFJsdnA0bU5RLXBHU19yeGdLUVJRaktSMnVxZmhDQXZzelJWSDBQb1BLRDN3ZDlYZkJuMDJWdmo5bGZZS0QwRFJMaFUzX2gxcjBZUlhpcmtCRHlnUFY3ZzhqQmhfM1JZZ3U4TmRwYWVCR2dibTgyV1HSAb8BQVVfeXFMTWxObU5PcnpZUE10VWhOTkpSV0o4QlJPa1JMYzBRUlN3OXM3VzhsaEc3Q1g2UmlveEZjc0dORGFNRlZjREZEbDcxSFVzOU5VcXpfUjR3c2dhLUNkZm0zRUJ0ZlBGajhVN3NuX2tlQjNFeDN1LV9WTWo3WDZaMVFJVkRDRi0wN1lrU1FHNVRGZHRrZTRtVnY3ZTRSYkJkdXBRd1g2WFZBd1hDYnhHVGJjWVRtUUlWODdGM25Sd3ZnMXM?oc=5",
+        "title": "CFTC announces intent to buy Anthropic services without open competition - FedScoop",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTm1mLThUYllNaGNFTkNCcWRlV3Y5cm1EVVVXTHdHc0Jld1R3aHV3d1l5SWY4V1FFZ0VkSldZTEI0WkVWSnJ1VFFkdGRGMHRsdXBVUGFWZWxKUDlVbDZLcE81SU43WUd6STl4clNtUksxeWc?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T10:03:09.000Z",
-        "summary": "Claude AI spots potential dwarf planet in NASA telescope data, Anthropic says Free Press Kashmir"
+        "published": "2026-12-09T22:31:51.000Z",
+        "summary": "CFTC announces intent to buy Anthropic services without open competition FedScoop"
       },
       {
-        "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage - Axios",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRGZVOGhERmN0c3NEWUR2cVBDZmx0bmYxMDZjcXNrcGdsTnF6MjROMmRwajE1Mml1Tjg3QWRkTm5LWjVNQzFiZVFvV1R3LVh6M3J2QVBRNnRHNV9MZXBEV2d3RUVHQ3ptSVB6bGxCdHVnU2ZoYkNTWDEwUnM?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T10:01:50.000Z",
-        "summary": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage Axios"
+        "title": "The Last Boring Slide",
+        "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+        "source": "HN · 78↑",
+        "hn_id": "50829626",
+        "published": "2026-12-09T22:02:28.000Z",
+        "summary": ""
       },
       {
-        "title": "Anthropic Expands Claude AI Cyber Safeguards to Prevent Encryption-Breaking Attacks - GBHackers News",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcDY4VWJIdzlfc1VZTzhQR2Y5aDkySVpZVUpGcGZMNW9uMUotUjdJYUI3TUhKcHpBYkZUM0Y5VnZoWl9FYktXWkhUYlgzWVViLUNKT0xFSnRWakpnWllZNUhQZW1wblh4TkU4U3ZPblRCek5DRVHSAXtBVV95cUxQMUVTX003OGZPSmRyZ1JxYlJqa0poaENvVVVnZFZGVXk3Z19kM2lPWi1YU1lYd2VYLVdCc2M3M3VwR1pNRDM3RUlFTWNHZUl4SUVIeElDUE54Nzk3YUxqTFdHem9ZdGVlVGZHZWswOWJqdk5wX05OaUxaOEU?oc=5",
-        "source": "Google News",
-        "published": "2026-12-09T09:58:46.000Z",
-        "summary": "Anthropic Expands Claude AI Cyber Safeguards to Prevent Encryption-Breaking Attacks GBHackers News"
+        "title": "Anthropic announces Explore, a Claude artifacts app store",
+        "url": "https://claude.com/resources/articles/explore-artifacts",
+        "source": "HN · 94↑",
+        "hn_id": "50829443",
+        "published": "2026-12-09T21:50:25.000Z",
+        "summary": ""
       },
       {
-        "title": "Anthropic tries to block Claude AI from being used to crack security systems - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+        "title": "Anthropic bans use of Claude to break cryptography - Computer Weekly",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T09:49:37.000Z",
-        "summary": "Anthropic tries to block Claude AI from being used to crack security systems BBC"
+        "published": "2026-12-09T21:15:34.000Z",
+        "summary": "Anthropic bans use of Claude to break cryptography Computer Weekly"
       },
       {
-        "title": "Anthropic bars users from using Claude to advance code-breaking techniques (ANT:NASDAQ) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0toX0ktdWFwUzhqNHI2ZWVucFJfSmZOd25EZmRfMWNjYTJhY2V3UEZkbVVEbnNlOExwUkhIWG02UkJueXBVNHhaYnBMUGxXQWRPbkR4VkFrUVZYMW5vcVU0M2xrY1l6eDJiWUZncTVYa295TFF2dlhFUTRHNjY1MVQ1SDQ1VVQ1emt6ZVhlZHpOdjF4Unh6b0NFRklFZTRjMXlXRmpEbGphM040MzJ6SlVR?oc=5",
+        "title": "Anthropic adds an Explore page to Claude so coworkers can find each other's artifacts - Startup Fortune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGNadk9pbkl1ODNaN1Y0U3JVQVVRR29obEh2SGZ4RXpNZGFFdnBJUXQ5M0pxUWNGZ19XaVR0eS1WWTdodEVXd0VXWE5Vb2xsdTB2b21fUU9nQk5xMHdzcGRxYzhWUlBwSlhDbkNzTWtVSEstS3o5Y1hiM1ZUMUR3dGJCT1BNR0JOdmV0eWhTcEFlYzNnXy1WbnpJZzRVTnBURUI1X3ZLeUZwNldVaFNwN093?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T09:48:31.000Z",
-        "summary": "Anthropic bars users from using Claude to advance code-breaking techniques (ANT:NASDAQ) Seeking Alpha"
+        "published": "2026-12-09T20:11:37.000Z",
+        "summary": "Anthropic adds an Explore page to Claude so coworkers can find each other's artifacts Startup Fortune"
       },
       {
-        "title": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption - Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajNBR3lDNFpGZnk1dENMNm1Dc3pVZTdyUWZvU2RlLTJEOHAxeXRZWDZyekVibjAxTWttSUdKUjRqYUtQaGxib2pIXy1USzFXMWlPRkMyX21NYlkyMG55LWN6T0hUYU41VXhjWFVqUWtHOEk1Q2V2aTJ3VlYxY3pnM05UQjVmamR0d0Q0ckZfV3VJandWdFMwM2dNSUxaQ3lQb1ZITkl1X19xTkJ5aS0xYw?oc=5",
+        "title": "A Security Researcher Broke Claude With Beyoncé Lyrics - The Atlantic",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGdaOWRMRExXZUdzQWloRXFxWVc4a2tUOGVuN3lCSWNJcTh0TjZsUVFYT3VLVEF6c0lDYXF3WkN1OTU4OXVrWVU5SWpLY3o3WjUxTnNmWW5CdmJFaUlZTzhNbS1XclZZa0Y0bVVTYkxxWDhFV3h0VUduX0t4cjV1MkdDXzl1cHpKeUtxckh5MXprWGYxNzVMTUR3?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T09:48:18.000Z",
-        "summary": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption Euronews.com"
+        "published": "2026-12-09T20:00:58.000Z",
+        "summary": "A Security Researcher Broke Claude With Beyoncé Lyrics The Atlantic"
       },
       {
-        "title": "Anthropic bans Claude from finding new ways to break encryption - Mezha",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wb2p5cDZwV0JzRW1iYnpJNkR4Y3dtVlVnaXhlenpyb2tjRGxhR0ozR05qQU5KYzRmbWI1WXlBSU82eFBHdDBkNFdxUHFvNDJCTWpBazh6M25vUlRJX3RDcE5jb0NUT2RNd3lpQ2haYjc4TmhUS0dfaNIBfkFVX3lxTFB0Nl9vX2ZjNFY0SkpFZHNPbXMwZzh0cHZsSm1paThiaDdZVXM5SEJkV3FJdk5kSGJGVjM1SmZTQ1hyZnh0Zk5Fd0ZjQUgweThqQm0zUnhER0ZYTDBOTmNlUktYb3VsNlVWRzJjMElHM3I3VGNFQ1lzNHoyeTR1QQ?oc=5",
+        "title": "Anthropic and Lightspeed back punctua to put Claude to work - Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWt0dGFPT08xZl8yTFFmSTdKSE9oMzhDOXY5SUdKT3VVTWxmRVVJT0tnc0UtUHJSenQ4TzZQQm9UeFl3cTZ2V25pUWF4X1diX1JyTXNISnhTWHhmdjBZcHluVDFad2FWRkRJT2hvekh0UW9MQk5vUGU5N25IYUU2ZjhJZXR3Ylo4VnpPc2xPUDBSTTFaUTZFNw?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T09:40:00.000Z",
-        "summary": "Anthropic bans Claude from finding new ways to break encryption Mezha"
+        "published": "2026-12-09T19:58:56.000Z",
+        "summary": "Anthropic and Lightspeed back punctua to put Claude to work Dealroom"
       },
       {
-        "title": "Anthropic Bans Claude Cryptography Attacks: Under 0.006% Hit - FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2lVUktaTDJyUU1YdFVUdHJLOTRQTl9CWnJjTlVGZllqZ3dGTTZsUnN6cUNwa1l2bUx6NndTc1JLU2JmZ19LcThpSF9kc25hUFRNZjZFRHdtOUFLeFE5XzliWUxRb2tyMlBfYVVpbHlFQWZnSXJqZUVjRXdxbzdQUnFIbWxfTE16STJ4NE1pMjNMeFhEeEMyblBxSE0zeHVjYUxjVEN2RHJaNzctU2c?oc=5",
+        "title": "Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRnhYS1BsaVE4Nm9VOFBWeV9VWWxpSGFScW5OQWVYRFplV0s3dDNKS2lYUE1IUEhzaWNhZzh5Z1p4ZjF0UXQwOUcxVmc0S0x4Q1p6MHoyVnJlYm1VeXZndXVwRXpJYmpYQnpKTHg3ZDJWUkJVcndaV0w0X3RYZHZwZ1h0Yy1FbnViNi1pZDNrOHBrTGc?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T09:21:46.000Z",
-        "summary": "Anthropic Bans Claude Cryptography Attacks: Under 0.006% Hit FinanceFeeds"
+        "published": "2026-12-09T19:58:05.000Z",
+        "summary": "Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts Unite.AI"
       },
       {
-        "title": "Anthropic tightens Claude restrictions to protect cryptographic systems - marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONGJ5OXZReVRVNjVidkRCcC1DeEJFRWlUd09CV1FZMTlWbFJ3eFRLTFR5Nzh6cDBidlBlVFVPZE5EMlRzcHhya0gtV25Ram1KeFRCOThmLW80NG9qTG1md1BHWWVTdDZCSjlsRnpqQzVLVmhoYVZxU1RKNWkyTUhCZGgxLW01N0JuaTBZbTVKSkY4OTRMUV9neU9NYXNEdmVLYVZ4U3I3RGtrVi1RNFMtUTlhUU12eWctV2NNRFhoZE9odUJRNnhyS0xBbmZFUXpIVTFEcmNfUXFnUS04eVl5NGxlbmdUWDFG?oc=5",
+        "title": "Anthropic Launches Artifacts Hub for Claude Team Sharing - The Tech Buzz",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkxJWElLbktUN05BeVNlZkNtclVYZlJGYlktU2lWQmVzcFJsOFAzSTNLWDgwOWdrVXd0a04wZWJrQVV0T1dSb09ydDBqbGVCckIwRWZ0S1o5dG84MGdtZXpObGY5b2J5dzhtR3EwY3BpNmNuZ1BwSklTYTEyMUlFTlVZbDFFZk5RaGdJSWlIeS1KdUU?oc=5",
         "source": "Google News",
-        "published": "2026-12-09T09:01:44.000Z",
-        "summary": "Anthropic tightens Claude restrictions to protect cryptographic systems marketscreener.com"
+        "published": "2026-12-09T19:37:19.000Z",
+        "summary": "Anthropic Launches Artifacts Hub for Claude Team Sharing The Tech Buzz"
+      },
+      {
+        "title": "Anthropic unveils Claude Explore page for finding colleagues’ artifacts - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLVHlheTdoLWU5Rk1ySU1UMWVnMUJLR1ZoNFFtcm9xMjVjT2gzYzdyWkFha3ozQTJmWmprN2NUdGFXaGM2ZUtSX2JfS0wxelJZXzVDaXVqR1liaVoxdFR2YkhJb3A5ZEVlZl9JeGdJdjZCRUhYdXc?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T19:35:23.000Z",
+        "summary": "Anthropic unveils Claude Explore page for finding colleagues’ artifacts Crypto Briefing"
+      },
+      {
+        "title": "Anthropic Tightens Claude’s Cryptography Rules: What Gets Blocked - eSecurity Planet",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZFY4aHp2bF9rQ09ONWt1dklwNXZkX1d0ckl4QW0wcTl5SmlHTnZnOWZ0RVlDZzBwUW42cXlRbTZuaXRQV3RTVEViYzhoNVlsMUVfZDZUTkczLWJaNm1KRTU2NDZhTnN3SkVMajlPeklESVFTX3k0UFJvTHE3b0pGVkF2RkZBbUJUVzhRdGktOXlVNjBOZVQ3S19mM2NGbE0yQmQ3azg1TkM?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T19:35:14.000Z",
+        "summary": "Anthropic Tightens Claude’s Cryptography Rules: What Gets Blocked eSecurity Planet"
+      },
+      {
+        "title": "Anthropic Rolls Out Claude Explore Page So Teams Can Reuse Colleagues' Artifacts - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pY1hReGJVeE1VZHkwYXAtV3lYc3JiSWFzelJKVkR1TWowSmxwRERkYmhiNlM3a19wd1FqSHhSemp0ZGVhRlgzNEUwY3dRZUhUWE1kOHpueW44OGMwd3hqQ1NpZG93ZDhIYVZydTNGWGVIVjdIaXc?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T19:25:00.000Z",
+        "summary": "Anthropic Rolls Out Claude Explore Page So Teams Can Reuse Colleagues' Artifacts BigGo Finance"
+      },
+      {
+        "title": "Anthropic launches Explore for sharing Claude creations, claim your username - 9to5Mac",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T19:15:00.000Z",
+        "summary": "Anthropic launches Explore for sharing Claude creations, claim your username 9to5Mac"
+      },
+      {
+        "title": "Rivian to Bring Anthropic’s Claude, Starbucks Orders to Its AI Assistant - Electric Vehicles",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGlIRDhOTHJyTzVDT2dwbHFaYXVuZVRxRUkxcno3TDItQVlMdE9FeE9FMkVxUk0zX2o3dk91YjBScE5KUFhBdHFoaGppaU8xcEFXd25lWG1jOFlNbFY0Rk1Zb241ZUFteGNaeEVPVWZ1UVdhNEItUUVCaTQxendpOGRZSUw3MU9jY0xJMV9PMk5yS3piMFp6NmstcndFUmZkTDRDTVBtN3FoQmM?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T19:09:00.000Z",
+        "summary": "Rivian to Bring Anthropic’s Claude, Starbucks Orders to Its AI Assistant Electric Vehicles"
+      },
+      {
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "source": "TechCrunch",
+        "published": "2026-12-09T19:00:00.000Z",
+        "summary": "Anthropic is also releasing a curated page of public artifacts."
+      },
+      {
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues - TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T19:00:00.000Z",
+        "summary": "Claude’s new explore page will let you find artifacts created by your colleagues TechCrunch"
+      },
+      {
+        "title": "Anthropic lets firms keep Microsoft-labelled files away from Claude - The Next Web",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObjlOV2NvM0ZBbF9DTVdleFhlczVZTlA1eElhQTd1LVJFWW9admo2NmluTXBOMGJpNEM0RFdUS015ZGpISGM3V0M4Z1ZKd1RmdTg0RDZCaVJmOWRKX3BRTEV2dHhzbzc4OHVDbTFLOEdTbEV2d3VUN1VYMGZLVjJSNDctRnAtTGRCQ3NZRjItVURucEJFamc?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T18:33:13.000Z",
+        "summary": "Anthropic lets firms keep Microsoft-labelled files away from Claude The Next Web"
+      },
+      {
+        "title": "The political economy of multi-agent governance - Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T18:28:01.000Z",
+        "summary": "The political economy of multi-agent governance Anthropic"
+      },
+      {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "source": "HN · 370↑",
+        "hn_id": "50826435",
+        "published": "2026-12-09T18:24:12.000Z",
+        "summary": ""
+      },
+      {
+        "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs - The Verge",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmo3aTkxN1ZHQjhPOE5Wb3VyM1FSMDcyb3ZjZ2JPNmNoV3B5al9lX0hrS0MxVDNwUlVRV2VlYU5sbFlUOEJYQUhZYVdvN3p0VjNuNFBLR1FBb3Z4TGJmN29YVFZHZ3Q5dGpOa2ZSRXVQdXJaNV9pVEFBWFphR2R3NGlIaXlNcWhJWEJGaHc3NThvLWctMktmZ0s3UQ?oc=5",
+        "source": "Google News",
+        "published": "2026-12-09T18:15:00.000Z",
+        "summary": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs The Verge"
       },
       {
         "title": "Claude turned one chat into my own Mac menu bar app",
@@ -621,18 +624,6 @@
         "_kind": "news_video"
       },
       {
-        "title": "Claude Code 2.1.321 fixes an MCP token leak",
-        "url": "https://www.youtube.com/shorts/IIBB-N5l3As",
-        "source": "Stefan Rows",
-        "channel": "Stefan Rows",
-        "channel_id": "UCDqZyVCTwg9UyRWKgQ7Gizg",
-        "video_id": "IIBB-N5l3As",
-        "thumbnail": "https://i.ytimg.com/vi/IIBB-N5l3As/hqdefault.jpg",
-        "published": "2026-11-22T17:00:24.000Z",
-        "summary": "",
-        "_kind": "news_video"
-      },
-      {
         "title": "Open Source AI Is Dangerously Close to Claude (And 30x Cheaper)",
         "url": "https://www.youtube.com/watch?v=K2UEMxBTu9M",
         "source": "Riley Brown",
@@ -641,6 +632,18 @@
         "video_id": "K2UEMxBTu9M",
         "thumbnail": "https://i.ytimg.com/vi/K2UEMxBTu9M/hqdefault.jpg",
         "published": "2026-11-21T20:11:03.000Z",
+        "summary": "",
+        "_kind": "news_video"
+      },
+      {
+        "title": "Google JUST Caught Up To Claude For Half The Price (NEON Tested)",
+        "url": "https://www.youtube.com/watch?v=LNIrmrZ_0gY",
+        "source": "Riley Brown",
+        "channel": "Riley Brown",
+        "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+        "video_id": "LNIrmrZ_0gY",
+        "thumbnail": "https://i.ytimg.com/vi/LNIrmrZ_0gY/hqdefault.jpg",
+        "published": "2026-11-20T21:41:40.000Z",
         "summary": "",
         "_kind": "news_video"
       }
@@ -1041,17 +1044,6 @@
         "summary": ""
       },
       {
-        "title": "Claude Code 2.1.321 fixes an MCP token leak",
-        "url": "https://www.youtube.com/shorts/IIBB-N5l3As",
-        "source": "Stefan Rows",
-        "channel": "Stefan Rows",
-        "channel_id": "UCDqZyVCTwg9UyRWKgQ7Gizg",
-        "video_id": "IIBB-N5l3As",
-        "thumbnail": "https://i.ytimg.com/vi/IIBB-N5l3As/hqdefault.jpg",
-        "published": "2026-11-22T17:00:24.000Z",
-        "summary": ""
-      },
-      {
         "title": "Open Source AI Is Dangerously Close to Claude (And 30x Cheaper)",
         "url": "https://www.youtube.com/watch?v=K2UEMxBTu9M",
         "source": "Riley Brown",
@@ -1061,9 +1053,36 @@
         "thumbnail": "https://i.ytimg.com/vi/K2UEMxBTu9M/hqdefault.jpg",
         "published": "2026-11-21T20:11:03.000Z",
         "summary": ""
+      },
+      {
+        "title": "Google JUST Caught Up To Claude For Half The Price (NEON Tested)",
+        "url": "https://www.youtube.com/watch?v=LNIrmrZ_0gY",
+        "source": "Riley Brown",
+        "channel": "Riley Brown",
+        "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+        "video_id": "LNIrmrZ_0gY",
+        "thumbnail": "https://i.ytimg.com/vi/LNIrmrZ_0gY/hqdefault.jpg",
+        "published": "2026-11-20T21:41:40.000Z",
+        "summary": ""
       }
     ],
     "tutorials": [
+      {
+        "title": "v2.1.341",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+        "source": "Claude Code Releases",
+        "published": "2026-12-09T20:25:55.000Z",
+        "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when…",
+        "tutorial_kind": "official"
+      },
+      {
+        "title": "feat: add PR review cookbooks for the Agent SDK and Managed Agents (#…",
+        "url": "https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4",
+        "source": "Anthropic Cookbook",
+        "published": "2026-12-09T16:30:25.000Z",
+        "summary": "feat: add PR review cookbooks for the Agent SDK and Managed Agents (#1011) Co-authored-by: Omeed Mariani",
+        "tutorial_kind": "official"
+      },
       {
         "title": "v2.1.340",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
@@ -1173,14 +1192,6 @@
         "tutorial_kind": "official"
       },
       {
-        "title": "v2.1.330",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-        "source": "Claude Code Releases",
-        "published": "2026-11-20T22:32:56.000Z",
-        "summary": "What's changed Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login , Claude Code applies the organization's settings and uses its cloud provider…",
-        "tutorial_kind": "official"
-      },
-      {
         "title": "ci: use claude-code-action v1 (#979)",
         "url": "https://github.com/anthropics/claude-cookbooks/commit/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
         "source": "Anthropic Cookbook",
@@ -1250,14 +1261,6 @@
         "source": "Anthropic Cookbook",
         "published": "2026-10-14T17:15:24.000Z",
         "summary": "feat(observability): add OpenTelemetry tracing cookbook (#922) New notebook showing how the Python SDK and the Claude API emit OpenTelemetry spans and how the traceparent header joins them into one…",
-        "tutorial_kind": "official"
-      },
-      {
-        "title": "feat(managed_agents): move plan-big-execute-small to multiagent_20261…",
-        "url": "https://github.com/anthropics/claude-cookbooks/commit/39cd5a7a3a29a73e7391e17b7644c51f34a6aaa1",
-        "source": "Anthropic Cookbook",
-        "published": "2026-10-14T02:56:52.000Z",
-        "summary": "feat(managed_agents): move plan-big-execute-small to multiagent_20261001 (#915) The recipe now sets the multiagent_20261001 type. The small-model worker is listed under subagents.predefined_agents,…",
         "tutorial_kind": "official"
       },
       {
@@ -1663,6 +1666,20 @@
     ],
     "claude_learning": [
       {
+        "title": "v2.1.341",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+        "source": "Claude Code",
+        "published": "2026-12-09T20:25:55.000Z",
+        "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\"…"
+      },
+      {
+        "title": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call…",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#december-9-2026",
+        "source": "Claude API Release Notes",
+        "published": "2026-12-09T00:00:00.000Z",
+        "summary": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the…"
+      },
+      {
         "title": "v2.1.340",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
         "source": "Claude Code",
@@ -1866,11 +1883,11 @@
         "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments;…"
       },
       {
-        "title": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages…",
+        "title": "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use…",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#december-3-2026",
         "source": "Claude API Release Notes",
         "published": "2026-12-03T00:00:00.000Z",
-        "summary": ""
+        "summary": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It…"
       },
       {
         "title": "Two Gmail accounts in Claude? My Claude has no button",
@@ -2055,13 +2072,6 @@
         "summary": "The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days. • A fix is live for an undercount in the Get Connector Usage Preview…"
       },
       {
-        "title": "Claude Code 2.1.321 fixes an MCP token leak",
-        "url": "https://www.youtube.com/shorts/IIBB-N5l3As",
-        "source": "YouTube · Stefan Rows",
-        "published": "2026-11-22T17:00:24.000Z",
-        "summary": ""
-      },
-      {
         "title": "Open Source AI Is Dangerously Close to Claude (And 30x Cheaper)",
         "url": "https://www.youtube.com/watch?v=K2UEMxBTu9M",
         "source": "YouTube · Riley Brown",
@@ -2069,11 +2079,11 @@
         "summary": ""
       },
       {
-        "title": "v2.1.330",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-        "source": "Claude Code",
-        "published": "2026-11-20T22:32:56.000Z",
-        "summary": "What's changed Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login , Claude Code applies the organization's settings and uses its cloud provider or gateway Added…"
+        "title": "Google JUST Caught Up To Claude For Half The Price (NEON Tested)",
+        "url": "https://www.youtube.com/watch?v=LNIrmrZ_0gY",
+        "source": "YouTube · Riley Brown",
+        "published": "2026-11-20T21:41:40.000Z",
+        "summary": ""
       },
       {
         "title": "The Claude Enterprise Analytics API has a new rule for when a chat in Chat and Cowork unified counts as a session. New…",
@@ -2143,13 +2153,6 @@
         "url": "https://platform.claude.com/docs/en/release-notes/overview#november-13-2026",
         "source": "Claude API Release Notes",
         "published": "2026-11-13T00:00:00.000Z",
-        "summary": ""
-      },
-      {
-        "title": "We’ve launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted…",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#november-12-2026",
-        "source": "Claude API Release Notes",
-        "published": "2026-11-12T00:00:00.000Z",
         "summary": ""
       }
     ]
