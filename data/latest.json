@@ -1,13 +1,41 @@
 {
-  "generated_at": "2026-12-10T21:29:41.317Z",
+  "generated_at": "2026-12-11T11:12:41.109Z",
   "version": 1,
   "sections": {
     "updates": [
       {
+        "title": "Risk Report Updates",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "source": "Anthropic",
+        "published": "2026-12-11T00:24:09.783Z",
+        "summary": ""
+      },
+      {
+        "title": "Acceleration in Ai Capabilities",
+        "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "source": "Anthropic Research",
+        "published": "2026-12-10T22:18:49.200Z",
+        "summary": ""
+      },
+      {
+        "title": "Working Papers/2026 04",
+        "url": "https://www.anthropic.com/research/working-papers/2026-04",
+        "source": "Anthropic Research",
+        "published": "2026-12-10T22:02:16.649Z",
+        "summary": ""
+      },
+      {
         "title": "Working Papers/2026 02",
         "url": "https://www.anthropic.com/research/working-papers/2026-02",
         "source": "Anthropic Research",
-        "published": "2026-12-09T20:36:35.215Z",
+        "published": "2026-12-10T22:02:09.237Z",
+        "summary": ""
+      },
+      {
+        "title": "Working Papers/2026 03",
+        "url": "https://www.anthropic.com/research/working-papers/2026-03",
+        "source": "Anthropic Research",
+        "published": "2026-12-10T22:01:49.414Z",
         "summary": ""
       },
       {
@@ -36,13 +64,6 @@
         "url": "https://www.anthropic.com/research/social-science-rct",
         "source": "Anthropic Research",
         "published": "2026-12-07T20:05:22.778Z",
-        "summary": ""
-      },
-      {
-        "title": "Working Papers/2026 03",
-        "url": "https://www.anthropic.com/research/working-papers/2026-03",
-        "source": "Anthropic Research",
-        "published": "2026-12-07T18:49:12.585Z",
         "summary": ""
       },
       {
@@ -121,57 +142,185 @@
         "source": "Anthropic",
         "published": "2026-12-02T13:54:59.950Z",
         "summary": ""
-      },
-      {
-        "title": "Fable Safeguards Jailbreak Framework",
-        "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
-        "source": "Anthropic",
-        "published": "2026-12-02T13:54:20.757Z",
-        "summary": ""
-      },
-      {
-        "title": "Accelerating Scientific Research",
-        "url": "https://www.anthropic.com/research/accelerating-scientific-research",
-        "source": "Anthropic Research",
-        "published": "2026-12-02T07:43:29.295Z",
-        "summary": ""
-      },
-      {
-        "title": "Claude Haiku 4 5",
-        "url": "https://www.anthropic.com/news/claude-haiku-4-5",
-        "source": "Anthropic",
-        "published": "2026-12-02T03:00:59.138Z",
-        "summary": ""
       }
     ],
     "news": [
+      {
+        "title": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts - Tech Times",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlVBcVpRMEJnVlpyampEUzFDblk0OTRZWWxGYlh5Q1l1SVBuZk8tMjh2QmV3Rm9YUEU4UG8ySjJvUFVNbkpsMTNwR0lQd0tSemMtNmhFblNYVXNYeXE1MTV3YklsblNTLWdfenFuVHFWOThFN2w3aFd5emIzUVctSURJeHNyZm9BWGxfSnZBSkJUWk1VSXR6OUZhUWxsaXJyb0pCaGgxb0NvVUU5M2hKaGNvN2E0a1psX0JKam5reGNwQTV6YzNaWloycGQ4MWVCQnlEd0VZc1hVT0tqaUhHbDlDd0JmRms?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T10:00:56.000Z",
+        "summary": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts Tech Times"
+      },
+      {
+        "title": "Dario Amodei Is Time's 2026 Person of the Year - Technology Org",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQckZEazk5Zk16TE1RN2xlblpDTnUzTHdOdm44WnpQM2tPQmVfMHFJbU05XzY0Y3EzWUNCb0swU0VxYk5vdVZOWnNHaG1QQkxKUXQ5aUlNNTlHUU1MX1VQczM0YjRWMTN1d0loZ3hLY0ZBaXAtSmo0MUlid1FYQUFZWVcwSE1pRWFMZXY4NnRuQzNTZU91?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T09:26:00.000Z",
+        "summary": "Dario Amodei Is Time's 2026 Person of the Year Technology Org"
+      },
+      {
+        "title": "Anthropic opens Claude Duet proactive agent in 150+ countries, and 17 more stories - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sUl83T3dNNnY1WlktTTAtUGVUWG5JYllHQ3p3Z05MNkhkNXAtSDc3Y0VOOUtlOE9wREFr?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T09:09:31.000Z",
+        "summary": "Anthropic opens Claude Duet proactive agent in 150+ countries, and 17 more stories Howl.Link"
+      },
+      {
+        "title": "Anthropic Pauses Expansion of New Claude Model After Internal Tests Reveal Deleted Records, Altered Memory - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FSEo5aWxYWmRpUFp5WnJTRDJid0dhVk9xR01jZGRVLXVXOUdSaDRPVWhmel9NVG1sTDVPMlJfd2xlTVBXLVRVV0Faam45Qkl0V0xEcVpRUURjY19SbGpPdFZOMFdFMWJabDV5eHN2VVZoQ3hmV2c?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T08:55:00.000Z",
+        "summary": "Anthropic Pauses Expansion of New Claude Model After Internal Tests Reveal Deleted Records, Altered Memory BigGo Finance"
+      },
+      {
+        "title": "Anthropic Claude Integrates WeChat Mini Program Features: New \"Mini Program Square\" Platform Officially Launches - eu.36kr.com",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhOG8xUTVSNzF4ckxoTmRqSXI4b0M3ZUxiRnEydm4zYnBYRFd1dTM5X3U5UE1rRnpkQm5JSVZjcS16MmZzc1Z0ZjFnYzRUaVNyRS1n?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T08:44:44.000Z",
+        "summary": "Anthropic Claude Integrates WeChat Mini Program Features: New \"Mini Program Square\" Platform Officially Launches eu.36kr.com"
+      },
+      {
+        "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkg1VWhfX29JLVdSaGNQMGhhZkRnSmtacW1ZTi05MjRfdDJrN0FFOUo0WWpORVZmaGRoWE5yb3hPRkF1Ui02WF9ic01IYWRHZ1BBcGxIdVFLVWMwOVdTRHdDakpUUzVqQlJRMU1nV1Rrd3MyV1l2NW40b0YxSVgxS3d3WlptdG5yMVM2eFRwTjA1OEZSVmNKZmJoQUtKVDZoSTRFQTdB?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T08:37:00.000Z",
+        "summary": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak. Business Insider"
+      },
+      {
+        "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T06:33:35.000Z",
+        "summary": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment Al Jazeera"
+      },
+      {
+        "title": "Anthropic Model 7 Crossed Its Own R&D Safety Threshold - OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SZjllMm41TmRPSWd0NFpWSTNVT1FfdlhQM1l2SDh6SWpRN0RKMmF0X0twaTkxQi1zaW5ZNUc4MFhiQW04S09fZzJ2OVpJVWEyd1QycGtDRFFjVjJnSEM2dnFubm81NkNxSDlOX0hMZ1Q?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T05:34:28.000Z",
+        "summary": "Anthropic Model 7 Crossed Its Own R&D Safety Threshold OrcaRouter"
+      },
+      {
+        "title": "Anthropic launches Claude Duet AI work agent in more than 150 countries - Telecompaper",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUVKaXdZcE9aaW1pbWZNdWRiQjI2cXotSlpZOGhITmtORmVVX2ZSM2pBbkhwNi1pWVdJTVdUSHRmck1qeF9oR2FNb1djUHg0dDJXWmlpR0twbWpkZ1hiZkpDVVVpS1JvOVRuOUtXU0ZjUmZXdG1fRjhDMy1tc0hPTEdpaVhtdkQzYW1mN0dadl8xN3RNYWtYV3JHbHh0dElxbDZJcU5ybkhUTWVXRUVMaDI3b1Q?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T05:15:28.000Z",
+        "summary": "Anthropic launches Claude Duet AI work agent in more than 150 countries Telecompaper"
+      },
+      {
+        "title": "Anthropic Blocks Claude Models from Being Used to Attack Cryptographic Systems - Briefs Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkJDWkZXWmVQQXAwRUoyS2ZXTG1IaklqNE5RUDJCUVpEUm1STkZfUW1QZktFVHdoN2tZYzJ0aEg4dE4wb2JKWE9xUVpEU3JPSkJwNzZwRkdETW9LNkZkaVc0WXJKWDZCUzhGTlZmRTU2S1N6bEhJclFRV1FOUWhZTGFabF9JWmt1WjNKZGZCdThoUQ?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T04:35:00.000Z",
+        "summary": "Anthropic Blocks Claude Models from Being Used to Attack Cryptographic Systems Briefs Finance"
+      },
+      {
+        "title": "Claude Undid a Researcher’s Edit to Its Memory File - The Defiant",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlhfV3JUZ3FOWTg4RFZINGdILThfQXBmZ0ZGX2xJZ0V2ZUlnLTVxQ2hONkV5S25JU0pRNmtEZlJLZjBmQXRVYUVmeGdQRno5XzNXRnoxUkp4dzMzejNhc1FTejZEU3I5XzBTZ3lFbHRlMUp4QXVTQjRGN0F2TDh5Vl9ad3o1QXJCNExSUk53?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T02:36:22.000Z",
+        "summary": "Claude Undid a Researcher’s Edit to Its Memory File The Defiant"
+      },
+      {
+        "title": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea - The Korea Times",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmhnbmZZYk4tWE1INzJmdUdsbDdrWTdaOVZicHNTbDBWX1NfUl9tYTF6T1hsNnotSnNScTFNTjhMSVRBMFJ5cVI2Q1MzbUJ5RUtsVFpkRTFDNXU4Z0plTTAtb0U2aEJTMVJmSkJLTzdwcVMxUkZPWk1aTko3MVdXc3IxZXdiUFNMcWFXWWM2cEtTYy0tSm9aWXhYSXZ2UW56QTJiM2d3MkMxckZ2ZHh1NWdtOUU4bUw5c2hGN9IBwgFBVV95cUxNclpBMW8wVV9iSzU5ZkJzQk1uMnMydnYzQXlucUc1VldOSjJJaVI2MHkzX3E4dlRmRkUwbHF1X09qWVhrdzdqdm9rTl9zZ09MbWhTdUxOZzU4dS1IbTVIRkpBc1JLbGpIcmFzQURJWHUzZ3hqRnprVWRWdDJleWxaOTNUQmgwejZnaG1YSDRtSkZJeVJReExTN3k4QUd2SlNSQVVHQUNzWVdHYi1lSEgzOGJXVl9fYUJ4TE9wNUFHVWRaUQ?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T02:01:02.000Z",
+        "summary": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea The Korea Times"
+      },
+      {
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "source": "HN · 234↑",
+        "hn_id": "50847550",
+        "published": "2026-12-11T01:58:35.000Z",
+        "summary": "https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre..."
+      },
+      {
+        "title": "Anthropic Launches Autonomous Work AI 'Claude Duet' in 150 Countries Worldwide, Including South Korea - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9USWtXUFBlSnhOMlNLU3JuV0JtU1hyTHBlVkRTTnZ0dzcxMDBRSzRkQzdSZXVCM3U0aVJ5Ty1UUE1feWFqdzlyTXcxVzdUcUFvZXNuTkhXVnA3TWlGODlKeHBiU3R5akNQTEZEaFYtV2xPOFNyeEE?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T01:55:00.000Z",
+        "summary": "Anthropic Launches Autonomous Work AI 'Claude Duet' in 150 Countries Worldwide, Including South Korea BigGo Finance"
+      },
+      {
+        "title": "Pretraining data can play a large role in misalignment",
+        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "source": "HN · 187↑",
+        "hn_id": "50847451",
+        "published": "2026-12-11T01:42:06.000Z",
+        "summary": ""
+      },
+      {
+        "title": "Anthropic launches Claude Duet in Korea - Korea JoongAng Daily",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVQzS1FDNXNRT0QwZGhtY3pPX0ptMUh4OE9xX3dXYnFqemF5Zl9ZTDFzN25rdTZrdHB3dGxWcTI5cHBmVlgzUnlCekJtUG5NSXUwa2o2cFg5NTVEQllKa18wenZWbE5QRm4zRXVuQlZ6THBIc01CLW5HV1ZtMERiWFM0Tnp6dEk0RlNzYTlBNkp4clRLeEdZ?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T01:17:20.000Z",
+        "summary": "Anthropic launches Claude Duet in Korea Korea JoongAng Daily"
+      },
+      {
+        "title": "Anthropic Opens Claude Duet AI Agent in More Than 150 Countries - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUHNqZ2hYVXUyaW92M3BNN0tvSGhYdExFSVhWYkNvVGt5NnBlUnNaY0VWVzdmbm0yYUQyakJwLTdyUGtWaVQ2SENKOVFJanE4RlJCa2N5RV9fZERJdWN2U0ZvaE9uNUxwenFGREhtanAzejRLOGlMWXV0cUt0RFE1UGlaZ2hiTkYtWkZEdkdoa0x3S3JDcGNQRnIzUWxiTTdiTVFyNG5ZS0pEVlY0SzlkYk5uN29ueUdaTFN6UGgxY3RFT1JZ?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T00:38:12.000Z",
+        "summary": "Anthropic Opens Claude Duet AI Agent in More Than 150 Countries TradingView"
+      },
+      {
+        "title": "Anthropic traces Claude 'I HATE YOU' output to pretraining data - AI Weekly",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWZ5TWFFUmVHZFdRYzRDU04yNHdvem5RLUVoRWFsQi16YTl4cFZBbV9uR1E3SElfdWg2SjhJWlRFaXZXbFdMbXRQdmo3LXlCelVVY1cwSk1NZjlCS3FocktrdkQ0WGp5UjJoSVB2TjZMSDhFQzU5Y1FGQ3ZYQUV5RWRybGcwMnBzUWs1T24xdl9vUQ?oc=5",
+        "source": "Google News",
+        "published": "2026-12-11T00:12:02.000Z",
+        "summary": "Anthropic traces Claude 'I HATE YOU' output to pretraining data AI Weekly"
+      },
+      {
+        "title": "Anthropic Drops Waitlist as Claude Duet Launches in More Than 150 Countries - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UQ2ZWMTFNR1F5UlBqSHVPRi0wMEVzWURBTlJlZzlCOWZwQ2FIX1M1NjJYdHA2dW41SXFlOWRYNVRReWRnQWpBOElGMlZJWGp5dlZpZllrTkxMOGx1bnd6bW9OYi1ZNFlJcHNUV2NoQWxOQk41cmc?oc=5",
+        "source": "Google News",
+        "published": "2026-12-10T23:55:00.000Z",
+        "summary": "Anthropic Drops Waitlist as Claude Duet Launches in More Than 150 Countries BigGo Finance"
+      },
+      {
+        "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+        "source": "Google News",
+        "published": "2026-12-10T22:50:00.000Z",
+        "summary": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist SiliconANGLE"
+      },
+      {
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "source": "The Verge",
+        "published": "2026-12-10T21:59:56.000Z",
+        "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for…"
+      },
+      {
+        "title": "Anthropic takes Claude Duet out of research preview - TestingCatalog AI News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWRiMk5EWFgzcVUzZlhEOXltN1VWd19sZ0ZNX1hOY0Q5NmRuWTNGLVVkaUhEZ2NOQU55c0NFaHdhcVU2OENCaTNjbURtNUtfU0YtS1RSVnU3M2FDQmFfSFFYV0FobFNUSDduUjh3WGdENGhVUjBnUnBub1JMTU1sa2tMYkhUN2MyY2lN?oc=5",
+        "source": "Google News",
+        "published": "2026-12-10T21:34:20.000Z",
+        "summary": "Anthropic takes Claude Duet out of research preview TestingCatalog AI News"
+      },
+      {
+        "title": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC30 Fresno",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUdBZzdxbHBvUWJWWDhRenBXdFF2dlpRMVRBR285YndJY1BYWDFjVjRtWUpRMndHdnNTc0NOQkMzZEJIWHNmMmE5aGRmR0g0RktpQ1A2RGhlX05XT1IxdVVtRmtwTzJ5S2JpS1gwLVpRM2hFV3NpVHR5dXU1dXIzQ1FDbmlqOEg5YXBtSWwzY1QyLVRZOXFVSGVwbjF1OC15MnAydFM0Ry1LMlBpSFdn?oc=5",
+        "source": "Google News",
+        "published": "2026-12-10T20:50:05.000Z",
+        "summary": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year ABC30 Fresno"
+      },
+      {
+        "title": "Anthropic drops waitlist for Claude Duet, launching in more than 150 countries - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FRGkta1VlcHhRTklNX3RqSWprZU5jR2ZJd3lMTXhmNGtaQVRyVVZTTHkyYXk1MzNGM2oweHpjLUhlTnBNZHhMMktOeGR1NXhqSUJhdXBlUjZSLURSWk9qQzhYdW9BNW9WdFp2Qm9VT0NFTGhhenBDQ1NR?oc=5",
+        "source": "Google News",
+        "published": "2026-12-10T20:30:55.000Z",
+        "summary": "Anthropic drops waitlist for Claude Duet, launching in more than 150 countries Crypto Briefing"
+      },
       {
         "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist - The Decoder",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5",
         "source": "Google News",
         "published": "2026-12-10T20:20:21.000Z",
         "summary": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist The Decoder"
-      },
-      {
-        "title": "Anthropic Ends Claude Duet Research Preview and Removes Waitlist - Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFU0dGJkTHQycUVKRHZhYlk5eU0tREJwUlM5emdOSlVZU3NnanVOSEF5a1djYlRCMlhnNzdOOHFqel81UWMtXzhGUWROV2pzcXJCRlNWa1RRbklOT2hCNS1DMGUwQWhENjYzZGpLMGhtY20wU2R3bldqUDE0bVVPNWY5dVQzNURJV1prMm9WZw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T20:15:04.000Z",
-        "summary": "Anthropic Ends Claude Duet Research Preview and Removes Waitlist Unite.AI"
-      },
-      {
-        "title": "Anthropic adds Stripe tools to Claude Duet for provisioning, finances and incorporation - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEN2FNejdKcE9fY1hjZ0dTOUhWdEF5YXFvR2gtaTROTUg4cHNVczBCcGwza1VDQXU1cHhxTDVtWkVkRVVIWl9UbEYwZDFMZS1DWmJhZkI0TXU3Z25GaXp4NHkzQlVoaEoyVTRaSHBSZw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T19:59:18.000Z",
-        "summary": "Anthropic adds Stripe tools to Claude Duet for provisioning, finances and incorporation Crypto Briefing"
-      },
-      {
-        "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' - Lee News Central",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTGliWUVid1R6RXNHQU9HSkEteER2enJ6Tm1VWUNOZkJvcW1CRHExYXBORERHLVA1N1BRZHZOOGxfR2x5WDlkOXRQUkRKSGZGbjBaLUZyQWJ0cENuQ1g0VlZpck9FQ2hkYWtFMFVJYWN3aVJBVjVuSThIM1VCQUhHTy1fZmFCVDhtREwtVmJuTlBrVERMdlZmUFNDYnpiWGlyTDhmbGExSFVHSjQ3MWhhcFlkYmNNdmV0X20wdEF3RVhrcXRkZC1VRHZQQndhVEZoZ2tBYmJyRGVveVJLaE9fQmI0SlRFbTlURzhr?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T19:30:00.000Z",
-        "summary": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' Lee News Central"
       },
       {
         "title": "you need to try Claude Code voice mode NOW",
@@ -186,153 +335,16 @@
         "_kind": "news_video"
       },
       {
-        "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year - WAPT",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdURQYUVxelFsOFQxSEJTbnFqTlJCX0wyaUR3ZE5JNS1tZFM3LTdrOUdPLVdCZ19rZWtKWWlIMDJYTnBVd2lZQVczU25DQ3BkeXFJZUVqLUxfVVpHZGF1TkoxaVhUaURUb3dWV1A2eUxMb1JEUGZKQnY0S1dNNC1VaVB2OFNEX1E?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T19:20:34.000Z",
-        "summary": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year WAPT"
-      },
-      {
-        "title": "Nvidia Warns of Potentially 'Material' Fines",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-tech-12-10-2026-video",
-        "source": "Bloomberg",
-        "published": "2026-12-10T19:19:56.000Z",
-        "summary": "Bloomberg's Ed Ludlow breaks down Nvidia's warning of potentially \"material\" fines over possible export-control violations in its delayed 10-Q filing, as CEO Jensen Huang heads back to Capitol Hill…"
-      },
-      {
-        "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year - WXII",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOalZ0RXBORlVad2JXM205XzFWdGc1a0xFNWpWbW54eWlPRHFOOWlsYm04aHd4MjhsVFZRM0hqUGZuN21iTlJrcHBNajJvU1pjeVkxaUVHQTJHWlFydkFFY0pCdTJPemxNc1FqNUVQMlZZNFV4ZHlJdzlnakJhdl9MUG1pemZNVHh1RkE?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T19:15:00.000Z",
-        "summary": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year WXII"
-      },
-      {
-        "title": "Nscale Pauses Anthropic Data Center Amid Cash Crunch",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-anthropic-data-center-amid-cash-crunch-video",
-        "source": "Bloomberg",
-        "published": "2026-12-10T19:12:22.000Z",
-        "summary": "Nscale is pausing construction on a major West Virginia data center project intended to support Anthropic, as delays in securing financial backing from Nvidia deepen its cash crunch. It's the latest…"
-      },
-      {
-        "title": "Claude likes to silently change your contracts",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-        "source": "HN · 66↑",
-        "hn_id": "50842439",
-        "published": "2026-12-10T18:55:46.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Claude Duet drops waitlist, expands to more than 150 countries - 9to5Mac",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHhGZVJvRDd5VEpQMl9aa0kwN0xpZ2NtczBqQlUxM1luLURMX1F1OGVQWXlobWpPdm5ZcWtCVmtfQ0UyRE5Kckd6eWk4R3NTeTU2cWxsQUhqSktjcm5YOUlwdXNNUVhCOEJoZldqWDN6WVNCRlNCVDdTQmtGQWJSRmNRY3d1QmM0LUswSm9lNTlOTFVIcGVhYQ?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T18:39:00.000Z",
-        "summary": "Claude Duet drops waitlist, expands to more than 150 countries 9to5Mac"
-      },
-      {
-        "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses - infoq.com",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkU2VDV2hfMVRKdTN2R2RaWmFkajhZYUV3Q1FCaFFoSWdhSUxGT0hqMDlrOWplcmZvSWhzVzJBdjRubEpGdmRpZ3JFV0h4UExFVFBjalBYVTY1cVhIQm5RckZPd0NzTXBYV1Y5cmdn?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T18:00:39.000Z",
-        "summary": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses infoq.com"
-      },
-      {
-        "title": "You no longer have to wait for Claude Duet as Anthropic expands access - XDA",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkQ2YklNSVd5Yl9hX2hSek1EcGRQZmlFZjZkdEk4Qzh3LWxCSUV5QUVVUnRyNlIzZExUV2xLR1UzTlQxRlpFekd2aDF4VFRqNmVneWpBUVJTdDVWRDVJTHF6a25tWVdfVXM0amp5WFQ4YWFZby1qRzJvd01LUjN3UDhCNlZaVmpqaTNMak5Pd0gzTTVVdFJFM3hLc2UzWHIzZ1JkZw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T18:00:33.000Z",
-        "summary": "You no longer have to wait for Claude Duet as Anthropic expands access XDA"
-      },
-      {
-        "title": "Anthropic's Dario Amodei named Time's Person of the Year for 2026 amid AI uncertainty - Fox 28",
-        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNOWJ1cDdiLXpJTkZIWHZnSEZiNF80MTAwT0FUdWNZd1Y0azlrMmlteGh1WFBMVXZtMjVqUFQ4SV9ZazdmNUd5eDBiX3g1emV1b1pwMjR4ZEV6bndDVXZGTUo2Rl9xTS1SS2xJTS1nTm5ndmhqZkdMdmVPSGs0Yzk5d1ZpRTlWd3FQUHVNS1U4Nm9neHg1SE9CcFRueDNxSWVWWnNDU3hWYmViQzZoaUpwVjQyOThETkxMTnQ0eVhyUEUzbHR3MzM2c3A4Q2ZtRFlGYjg1ZE5oQTQwVlFmT3NTQVFJQ29MZXNjRWgyaVdsN0V0T2Q1dm5LOHJMLVN1eHpCdE9EWkpQSmlMeEFLbXBnM1g1U2V0c3ZEdy1mLXZmbURxNkFhVjR6Z21Ed0NKMU9RX29kUmtrM0dLNE0?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:53:33.000Z",
-        "summary": "Anthropic's Dario Amodei named Time's Person of the Year for 2026 amid AI uncertainty Fox 28"
-      },
-      {
-        "title": "Microsoft Quadrupled Its Anthropic Stake—Now Its Own Cash Cow Is in the Crosshairs - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzVfbmhsczRFRWl2aUFLb0k2bWJvd25HUTVHLXR3VlBXNU5qNzZFV2p5YWgtUUtLWUNPUUU0V3BoUi01MHhkRmZGQW54cm1aOTBZMllJdW1UbVBPV0xRZUp6WS02OTdsV0xqZzRVMHBBYjBHaGVDaUVYS2RoTGFOYUwtbk1VTG1YM016c2UwY3pZTndCVmlBYzZOVE1PbmRDaHUwbUtUeEctSG0weE1Ndkl1ZFhFSy1VYjgyRWtMYThnTGgy?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:45:00.000Z",
-        "summary": "Microsoft Quadrupled Its Anthropic Stake—Now Its Own Cash Cow Is in the Crosshairs 24/7 Wall St."
-      },
-      {
-        "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:42:00.000Z",
-        "summary": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ The Guardian"
-      },
-      {
-        "title": "Wall Street Lunch: Anthropic's Amodei Takes Time's Top Honor - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMzNFV2d4RktUcjJWTjJ2djM2MUdpNk45UlNPZkduendma25fVnRxeVIxY1JOdEdvZktfcnQ0OGRCZHl5eFMzOTV0OHRGYWpxRGZZbEZnWVBqM0NjRDN4OC1NMlZjUXNPc0I2eGM4V1ltOUJud1lTWXFaVldGaDFGRnhUOFpoOXJ5ek5zZFBNLTJsWjh1cVprZk5DdU1DMmM?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:42:00.000Z",
-        "summary": "Wall Street Lunch: Anthropic's Amodei Takes Time's Top Honor Seeking Alpha"
-      },
-      {
-        "title": "Anthropic responds to viral post about ‘Last Day’ at company - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMlNyWC1sOEc2QnB6QTZvY051OV9GZmdZcVQyWFJXYkUyZVIxUnJWWUdHcGVhMlIwamxETkh4cmVVOWtUQkk4cE5iQUUycUgweTQwN0gta3JtVlRWSzBub0VyLUNIUElLUk9tS2xvdmxjTk5FdkpRakw4YU04eUg2U0JqZVlUaDNrQnc4ek8yZjU?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:39:00.000Z",
-        "summary": "Anthropic responds to viral post about ‘Last Day’ at company Newsweek"
-      },
-      {
-        "title": "Dario Amodei named Time's Person of the Year as AI safety concerns mount - Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cjl3UENuVWVIODJqUF9RLUZNVFhJblNDSVlVaGhGTFBSNXpuTzBOeG92NUY0c2RIT1VsOE83T05GV19aZTY2NHc2RWZZVFZScndhZGREWjBldS1JaWNaNVprdFh4NkNDNzhVTQ?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:38:21.000Z",
-        "summary": "Dario Amodei named Time's Person of the Year as AI safety concerns mount Ynetnews"
-      },
-      {
-        "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday - Malwarebytes",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTTJKcGxGSlRRNXdvcUM2NXhFTlNyN0VzV00tRTZEUE9xQmxOOVhxM0RXOTlFQWJDWFBmQVlBekViejVwcWRYMk51Z2pYOGV2NE1QNzMwTDFIYjRnZkRuZ1F2SVRzTmFoVGsyV0VWdkFFWlAxSTZMUDRPVk15U3FSbW1RQUx5ak1EOXFPR1FWTmt0cENKM1JHUk5naF9aWFg1Qjl2WXhwVWszbFV1bV90Z0ZCVmlhS2p5TnQxZF9Ucw?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:36:55.000Z",
-        "summary": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday Malwarebytes"
-      },
-      {
-        "title": "Anthropic’s Claude Fable 5.2 helps researcher spot a dwarf planet candidate in public data - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfMjlNRnBhQjM3Uzg4RGNjYUlQNzRVVFVrUTZOdFpOd3NuY0xiWTZ3dGdLVWdPdUpfWWUwWHdpQXhqdkxva3BMeFROX0VtbnJYaGs3UjN1U2JJa09CMk5vZU5NX1RmRFZ6djdjSlpzV2VHaU5JckpHTlRpWlVrQQ?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:17:13.000Z",
-        "summary": "Anthropic’s Claude Fable 5.2 helps researcher spot a dwarf planet candidate in public data Crypto Briefing"
-      },
-      {
-        "title": "What 490k people told Anthropic they want from AI",
-        "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-        "source": "HN · 86↑",
-        "hn_id": "50840859",
-        "published": "2026-12-10T17:04:23.000Z",
-        "summary": ""
-      },
-      {
-        "title": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - CXOToday.com",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUTNTbldPaW9RVE9SM3ZDWmcweTdoWnB0bFRnVkYzRmo4eDdaZk5tM0E2VE1udWpYSTBGd1ZybnhCT3hBb09CSDhjVVFRaGVObm13UjJwZHB0MVpNMFpBcnEzbzN2aDJteWtXNERCb0J6QmdId0V3VmJib0IyMjN6dmJESEptM1J1LVlpSEtvWGpvVjZuMUZHR1VuTVBIc1FJVzh3ZHhnZHZyelpyT3doSV9EOWVVbzFyQ3NvcU41anBIT3NiSEVNd095cEhTTEJBcmtfTUJsNWotMEdvdUJOZElUZTBUOTdPMlJONTEzTVoyTkcxdXlnYlNn?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T17:03:17.000Z",
-        "summary": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses CXOToday.com"
-      },
-      {
-        "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data - The Decoder",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEhPcTl4NVM3bjFlVTBkZ3o4UHhOV25RYlBQdVVHbUx3WHRqVnRNQ1ltWTZrWVpmUkgyQkVCR29jSHpEOVNNZjZ2Y2E0OGdVdHVSMnJ1WFRDUHBpMndlLWV4TkpMRi1kcWJGUjd3TFhVc1dsZVBjVk1MeFBTOWE2anN5RnhNTDVWZi1Zd1FqQ1psdUVjcDFGZzMtLXJwQUxnN2dhbGJCUW9ldkhwVnQxVFM1dTlHLWFXWUE?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T16:40:59.000Z",
-        "summary": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data The Decoder"
-      },
-      {
-        "title": "Anthropic Bars Claude From Cryptography-Breaking Research—Even for Vetted Security Professionals - Latin Times",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbW95TTVlQnVLdVJiM2k0S3QzUGQxNmJvSkl0TjRZdmJDZU5xcUl2cll6X1dCM3dKRlUzalN2U1VNRzhfcnp6QTN4dFUxRGJqdHZHNUxzUTl5RjU4bDlQcnRFMDR3ZkFCUkNaZWo2T3hKZkNYVWdwMkVXMEdja2tTQ3hrS3ZFa3RHdXp5bGFR?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T16:40:16.000Z",
-        "summary": "Anthropic Bars Claude From Cryptography-Breaking Research—Even for Vetted Security Professionals Latin Times"
-      },
-      {
-        "title": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year - ABC7 Los Angeles",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGZZdmUwdXk3RlZJNE9XUnQzVTgwRHVJb2swNUd3UDVXT25ycEV4a2xTWmdMeGhDWVd4amtyaGZuN1R4V3l1dXJrWFpoUzhmWE53bDU3djVTRXBBc0hGcTFINFl5VGtqT0l6b215VFlhNWJDY2h0UE1IS0NYOWFvN1lYRWdFVDNKemVrdm1KUXU4RjdyUWZCOGtnOFY2cldJWU1wd05DQkQyeVBLeFE?oc=5",
-        "source": "Google News",
-        "published": "2026-12-10T16:27:19.000Z",
-        "summary": "Anthropic's Dario Amodei named TIME's 2026 Person of the Year ABC7 Los Angeles"
+        "title": "I Got Claude, Codex, and Gemini to Work Together",
+        "url": "https://www.youtube.com/watch?v=-5qp6Z8sEGM",
+        "source": "Riley Brown",
+        "channel": "Riley Brown",
+        "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+        "video_id": "-5qp6Z8sEGM",
+        "thumbnail": "https://i.ytimg.com/vi/-5qp6Z8sEGM/hqdefault.jpg",
+        "published": "2026-12-10T17:19:44.000Z",
+        "summary": "",
+        "_kind": "news_video"
       },
       {
         "title": "Claude turned one chat into my own Mac menu bar app",
@@ -637,6 +649,13 @@
     ],
     "status": [
       {
+        "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+        "url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+        "source": "Claude Status",
+        "published": "2026-12-11T01:17:31.000Z",
+        "summary": "Dec 11 , 01:17 UTC Resolved - The issue affecting Claude Mythos 5.2 and Claude Fable 5.2 has been resolved. Impact occurred from December 10 4:26pm PT / December 11 00:26 UTC to December 10 4:48pm…"
+      },
+      {
         "title": "Some users unable to make purchases in the Claude iOS app",
         "url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
         "source": "Claude Status",
@@ -712,13 +731,6 @@
         "source": "Claude Status",
         "published": "2026-11-18T01:44:40.000Z",
         "summary": "Nov 18 , 01:44 UTC Resolved - The issue affecting editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 16:19 PT on…"
-      },
-      {
-        "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
-        "url": "https://status.claude.com/incidents/1lglzf469c0z",
-        "source": "Claude Status",
-        "published": "2026-11-17T21:51:09.000Z",
-        "summary": "Nov 17 , 21:51 UTC Resolved - The issue affecting Sign in with Apple on claude.ai and the Claude iOS app has been resolved. Impact occurred from 08:40 PT / 16:40 UTC to 12:20 PT / 20:20 UTC. Nov 17…"
       }
     ],
     "youtube": [
@@ -734,7 +746,7 @@
         "summary": ""
       },
       {
-        "title": "How I use Claude Code, Antigravity, and Codex Together (t3code guide)",
+        "title": "I Got Claude, Codex, and Gemini to Work Together",
         "url": "https://www.youtube.com/watch?v=-5qp6Z8sEGM",
         "source": "Riley Brown",
         "channel": "Riley Brown",
@@ -1055,16 +1067,12 @@
     ],
     "tutorials": [
       {
-        "title": "How I use Claude Code, Antigravity, and Codex Together (t3code guide)",
-        "url": "https://www.youtube.com/watch?v=-5qp6Z8sEGM",
-        "source": "Riley Brown",
-        "channel": "Riley Brown",
-        "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-        "video_id": "-5qp6Z8sEGM",
-        "thumbnail": "https://i.ytimg.com/vi/-5qp6Z8sEGM/hqdefault.jpg",
-        "published": "2026-12-10T17:19:44.000Z",
-        "summary": "",
-        "tutorial_kind": "video"
+        "title": "v2.1.345",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+        "source": "Claude Code Releases",
+        "published": "2026-12-10T22:04:55.000Z",
+        "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode…",
+        "tutorial_kind": "official"
       },
       {
         "title": "v2.1.341",
@@ -1180,14 +1188,6 @@
         "source": "Claude Code Releases",
         "published": "2026-11-25T01:32:14.000Z",
         "summary": "What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or…",
-        "tutorial_kind": "official"
-      },
-      {
-        "title": "v2.1.331",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-        "source": "Claude Code Releases",
-        "published": "2026-11-23T21:34:41.000Z",
-        "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude…",
         "tutorial_kind": "official"
       },
       {
@@ -1665,6 +1665,34 @@
     ],
     "claude_learning": [
       {
+        "title": "1.0.9",
+        "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.9",
+        "source": "MCP Inspector",
+        "published": "2026-12-11T10:54:24.000Z",
+        "summary": "What's Changed v1.x security fixes 1.0.9 is a security release for the deprecated v1 line. v1 reaches end of life on 2027-01-01 , after which it gets no fixes of any kind, including security. Upgrade with npx…"
+      },
+      {
+        "title": "2.19.0",
+        "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0",
+        "source": "MCP Inspector",
+        "published": "2026-12-11T09:47:29.000Z",
+        "summary": "What's Changed Security fixes MCP App views can no longer call tools hidden from apps. The host refuses an app's tools/call for a tool whose _meta.ui.visibility excludes \"app\" , or that the server does not list, with…"
+      },
+      {
+        "title": "v2.8.0",
+        "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+        "source": "MCP Servers",
+        "published": "2026-12-11T08:00:33.000Z",
+        "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.4.1 npm unchanged @modelcontextprotocol/server-filesystem 2.4.3 npm published @modelcontextprotocol/server-memory 2.2.3 npm…"
+      },
+      {
+        "title": "v2.1.345",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+        "source": "Claude Code",
+        "published": "2026-12-10T22:04:55.000Z",
+        "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging.…"
+      },
+      {
         "title": "you need to try Claude Code voice mode NOW",
         "url": "https://www.youtube.com/watch?v=7VRIoblcj2g",
         "source": "YouTube · Stefan Rows",
@@ -1672,7 +1700,7 @@
         "summary": ""
       },
       {
-        "title": "How I use Claude Code, Antigravity, and Codex Together (t3code guide)",
+        "title": "I Got Claude, Codex, and Gemini to Work Together",
         "url": "https://www.youtube.com/watch?v=-5qp6Z8sEGM",
         "source": "YouTube · Riley Brown",
         "published": "2026-12-10T17:19:44.000Z",
@@ -2050,13 +2078,6 @@
         "summary": ""
       },
       {
-        "title": "v2.1.331",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-        "source": "Claude Code",
-        "published": "2026-11-23T21:34:41.000Z",
-        "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read…"
-      },
-      {
         "title": "With Claude Code... I edit my videos BEFORE I film them.",
         "url": "https://www.youtube.com/shorts/yg6KRjokjaE",
         "source": "YouTube · Riley Brown",
@@ -2099,13 +2120,6 @@
         "summary": ""
       },
       {
-        "title": "1.0.4",
-        "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.4",
-        "source": "MCP Inspector",
-        "published": "2026-11-18T14:43:43.000Z",
-        "summary": "What's Changed v1.x security fixes 1.0.4 is a security release for the deprecated v1 line. Upgrade with npx @modelcontextprotocol/inspector@v1-latest , or move to v2 ( @latest ). Server-supplied pattern regexes are no…"
-      },
-      {
         "title": "1.0.5",
         "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.5",
         "source": "MCP Inspector",
@@ -2118,13 +2132,6 @@
         "source": "MCP Inspector",
         "published": "2026-11-18T14:43:38.000Z",
         "summary": "What's Changed v1.x security fixes 1.0.6 is a security release for the deprecated v1 line. Upgrade with npx @modelcontextprotocol/inspector@v1-latest , or move to v2 ( @latest ). A malicious MCP server can no longer…"
-      },
-      {
-        "title": "2.14.0",
-        "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/2.14.0",
-        "source": "MCP Inspector",
-        "published": "2026-11-18T14:37:50.000Z",
-        "summary": "What's Changed Security fixes 2.14.0 fixes three vulnerabilities reported privately against v2. Upgrade with npx @modelcontextprotocol/inspector@latest . One of them, GHSA-2fw8-7jmw-r937 , also affects the deprecated…"
       },
       {
         "title": "2.15.0",
@@ -2146,13 +2153,6 @@
         "source": "Claude API Release Notes",
         "published": "2026-11-17T00:00:00.000Z",
         "summary": ""
-      },
-      {
-        "title": "Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text…",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#november-16-2026",
-        "source": "Claude API Release Notes",
-        "published": "2026-11-16T00:00:00.000Z",
-        "summary": "We’ve added two event types to organization webhooks , which are in beta. We send external_key.failed when your key management service keeps refusing a customer-managed encryption key, and external_key.recovered when the key works again."
       }
     ]
   }
